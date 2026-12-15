@@ -127,12 +127,6 @@ namespace Farm.Character
         {
             if (currentItem == null || currentItem.IsEmpty()) return;
 
-            // 0. 괭이를 들고 있으면 괭이질 애니메이션 재생
-            if (currentItem.Record.HashedPK == ItemTableKeys._0_괭이)
-            {
-                PlayHoeAnim();
-            }
-
             // 1. 기존 즉시 발동 이펙트 처리
             if (_immediateEffectTable.TryGetReferencingRecords(ItemEffectImmediateTable.INDEX_EFFECT, currentItem.Record, out var effects))
             {
@@ -161,16 +155,6 @@ namespace Farm.Character
 
                 _tileFsm.StartInteraction(targetCell, layerIndex, categoryMask, maxRange);
             }
-        }
-
-        // 괭이질 애니메이션 재생
-        private void PlayHoeAnim()
-        {
-            // 이미 괭이질(또는 낚시 등) 중이라 이동이 잠겨 있으면 새로 재생하지 않음
-            // (잠금/해제는 Tori.controller의 Hoe 상태에 붙은 HoeStateBehaviour가 처리)
-            if (_moveFeature != null && !_moveFeature.canMove) return;
-
-            _animFeature?.PlayHoe();
         }
 
         /// <summary>
