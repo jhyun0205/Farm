@@ -42,6 +42,8 @@ namespace Farm.Character
 #if UNITY_EDITOR
             // 테스트 획득 예시 (자동 생성된 ulong 키 사용)
             AcquireItem(ItemTableKeys._0_괭이);
+            AcquireItem(ItemTableKeys._10_물뿌리개);
+            AcquireItem(ItemTableKeys._20_낫);
             //AcquireItem(ItemTableKeys._30_낚시대, 1);
             //AcquireItem(ItemTableKeys._100_볍씨, 50);
 #endif

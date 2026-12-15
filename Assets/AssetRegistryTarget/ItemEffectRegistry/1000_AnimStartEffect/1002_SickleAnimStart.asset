@@ -9,6 +9,6 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ece637070116b084cbc5df0d9a0be249, type: 3}
-  m_Name: 1000_HoeEffect
-  m_EditorClassIdentifier: Assembly-CSharp::Farm.GameData.HoeEffect
+  m_Script: {fileID: 11500000, guid: 1e4c739f9e019a7438822a545759a117, type: 3}
+  m_Name: 1002_SickleAnimStart
+  m_EditorClassIdentifier: Assembly-CSharp::Farm.GameData.Item.SickleAnimStart

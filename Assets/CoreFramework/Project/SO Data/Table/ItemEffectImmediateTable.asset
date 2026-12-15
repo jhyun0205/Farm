@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: ItemEffectImmediateTable
   m_EditorClassIdentifier: Assembly-CSharp::Farm.GameData.Item.ItemEffectImmediateTable
   _preloadCommands:
-  - rid: 5935970062788722782
+  - rid: 5935970068736245839
   _table:
   - _hash: 13290603582140803219
     _primarykey: "0\x1F\uAD2D\uC774\x1F1000"
@@ -25,10 +25,30 @@ MonoBehaviour:
     itemFK:
       _key: "0\x1F\uAD2D\uC774"
       _hash: 11766870585033640650
+  - _hash: 102673634355962459
+    _primarykey: "10\x1F\uBB3C\uBFCC\uB9AC\uAC1C\x1F1002"
+    itemId: 10
+    itemName: "\uBB3C\uBFCC\uB9AC\uAC1C"
+    itemEffectId:
+      _id: 1002
+    effectValues: 
+    itemFK:
+      _key: "10\x1F\uBB3C\uBFCC\uB9AC\uAC1C"
+      _hash: 13825979612340675799
+  - _hash: 16759323472518932459
+    _primarykey: "20\x1F\uB0AB\x1F1001"
+    itemId: 20
+    itemName: "\uB0AB"
+    itemEffectId:
+      _id: 1001
+    effectValues: 
+    itemFK:
+      _key: "20\x1F\uB0AB"
+      _hash: 4098333574858121452
   references:
     version: 2
     RefIds:
-    - rid: 5935970062788722782
+    - rid: 5935970068736245839
       type: {class: 'AssetPreloadCommand`2[[Farm.GameData.Item.ItemEffect, Assembly-CSharp],[Farm.GameData.Item.ItemEffectRegistry, Assembly-CSharp]]', ns: CoreEngine.GameData, asm: CoreEngine}
       data:
-        ids: e803000000000000
+        ids: e803000000000000e903000000000000ea03000000000000

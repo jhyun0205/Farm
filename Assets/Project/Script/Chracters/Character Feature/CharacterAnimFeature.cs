@@ -18,6 +18,8 @@ namespace Farm.Character
         int Hash_FishMiss;
         int Hash_ChangeSubState;
         int Hash_Hoe;
+        int Hash_Sickle;
+        int Hash_Wartering;
 
         protected override void OnInitialized()
         {
@@ -37,6 +39,8 @@ namespace Farm.Character
             Hash_FishMiss = Animator.StringToHash("FishMiss");
             Hash_ChangeSubState = Animator.StringToHash("ChangeSubState");
             Hash_Hoe = Animator.StringToHash("Hoe");
+            Hash_Sickle = Animator.StringToHash("Sickle");
+            Hash_Wartering = Animator.StringToHash("Wartering");
         }
 
         // 이동 잠금 여부 확인용 (괭이질/낚시 등 액션 중에는 바라보는 방향 고정)
@@ -65,6 +69,18 @@ namespace Farm.Character
         {
             SetParam(Hash_ChangeSubState);
             SetParam(Hash_Hoe);
+        }
+
+        public void PlaySickle()
+        {
+            SetParam(Hash_ChangeSubState);
+            SetParam(Hash_Sickle);
+        }
+
+        public void PlayWartering()
+        {
+            SetParam(Hash_ChangeSubState);
+            SetParam(Hash_Wartering);
         }
 
     }
