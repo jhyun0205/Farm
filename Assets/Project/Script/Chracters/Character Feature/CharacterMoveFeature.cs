@@ -49,6 +49,9 @@ namespace Farm.Character.Move
                 EventBus<ManualMoveInputDetectedEvent>.Publish(new ManualMoveInputDetectedEvent());
             }
 
+            // 액션 중(이동 잠금)에는 좌우 반전도 하지 않음 → 괭이질 등 도중 방향 고정
+            if (!canMove) return;
+
             // Scale -1을 이용한 좌우 반전 로직
             // x값이 0일 때는 마지막 방향을 유지하기 위해 '0이 아닐 때만' 업데이트
             if (input.x != 0)

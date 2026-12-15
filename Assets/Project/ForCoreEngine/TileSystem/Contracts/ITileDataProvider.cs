@@ -1,6 +1,6 @@
 namespace CoreEngine.TileSystem.Contracts
 {
-    public readonly struct TileCreationInfo
+    public readonly struct TileCreationInfo //데이터
     {
         public readonly ulong TileID;
         public readonly byte LayerIndex;
@@ -26,7 +26,7 @@ namespace CoreEngine.TileSystem.Contracts
         }
     }
 
-    public interface ITileDataProvider
+    public interface ITileDataProvider // 데이터를 꺼내기 위함
     {
         bool TryGetTileCreationInfo(ulong tileId, out TileCreationInfo info);
     }
