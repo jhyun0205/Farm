@@ -8,6 +8,7 @@ using System.Collections.Generic;
 using UnityEngine;
 // 타일 시스템 참조 추가
 using CoreEngine.TileSystem.Logic;
+using Farm.Character.Move;
 
 namespace Farm.Character
 {
@@ -18,6 +19,9 @@ namespace Farm.Character
         private ItemInstance currentItem;
         private BaseCharacter character;
         private CharacterInventory inventory;
+        // 괭이질 애니메이션 재생 / 이동 잠금 확인용
+        private CharacterAnimFeature _animFeature;
+        private CharacterMoveFeature _moveFeature;
 
         // 타일 상호작용 FSM
         private TileInteractionFSM _tileFsm;
@@ -61,6 +65,9 @@ namespace Farm.Character
 
             // 타일 체커 가져오기
             Host.TryGetFeature(out _tileChecker);
+
+            Host.TryGetFeature(out _animFeature);
+            Host.TryGetFeature(out _moveFeature);
         }
 
         /// <summary>
@@ -120,6 +127,12 @@ namespace Farm.Character
         {
             if (currentItem == null || currentItem.IsEmpty()) return;
 
+            // 0. 괭이를 들고 있으면 괭이질 애니메이션 재생
+            if (currentItem.Record.HashedPK == ItemTableKeys._0_괭이)
+            {
+                PlayHoeAnim();
+            }
+
             // 1. 기존 즉시 발동 이펙트 처리
             if (_immediateEffectTable.TryGetReferencingRecords(ItemEffectImmediateTable.INDEX_EFFECT, currentItem.Record, out var effects))
             {
@@ -148,6 +161,16 @@ namespace Farm.Character
 
                 _tileFsm.StartInteraction(targetCell, layerIndex, categoryMask, maxRange);
             }
+        }
+
+        // 괭이질 애니메이션 재생
+        private void PlayHoeAnim()
+        {
+            // 이미 괭이질(또는 낚시 등) 중이라 이동이 잠겨 있으면 새로 재생하지 않음
+            // (잠금/해제는 Tori.controller의 Hoe 상태에 붙은 HoeStateBehaviour가 처리)
+            if (_moveFeature != null && !_moveFeature.canMove) return;
+
+            _animFeature?.PlayHoe();
         }
 
         /// <summary>
