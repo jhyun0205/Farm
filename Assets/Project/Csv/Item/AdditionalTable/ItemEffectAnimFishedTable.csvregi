@@ -1,0 +1,12 @@
+{
+  "tableFileName": "ItemEffectAnimFishedTable.csv",
+  "bindings": {
+    "itemEffectId": {
+      "registryName": "ItemEffectRegistry",
+      "registrySoGuid": "9b222e25bca13ca4cb927cd7a7790b90",
+      "assetType": "Farm.GameData.Item.ItemEffect",
+      "regiMetaPath": "../../AssetRegistryTarget/ItemEffectRegistry/.regimeta",
+      "syncedRevision": 5
+    }
+  }
+}

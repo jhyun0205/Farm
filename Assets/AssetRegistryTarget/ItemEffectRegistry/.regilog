@@ -1,6 +1,6 @@
 {
     "registrySoGuid": "9b222e25bca13ca4cb927cd7a7790b90",
-    "currentRevision": 4,
+    "currentRevision": 5,
     "assets": [
         {
             "guid": "22a9c463731ede346a8ef8737b91a43e",
@@ -20,6 +20,17 @@
                     "rev": 4,
                     "id": 0,
                     "date": "2026-12-16T09:26:34Z"
+                }
+            ]
+        },
+        {
+            "guid": "29dd7a24f166c0e45936acfbc58a17bb",
+            "lastKnownName": "OnHoeUsed.asset",
+            "history": [
+                {
+                    "rev": 5,
+                    "id": 1000,
+                    "date": "2026-12-16T20:00:28Z"
                 }
             ]
         },

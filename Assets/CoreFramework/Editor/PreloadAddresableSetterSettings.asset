@@ -27,6 +27,9 @@ MonoBehaviour:
   - TypeFullName: Farm.GameData.Item.ItemDurableTable
     TypeName: ItemDurableTable
     IsEnabled: 1
+  - TypeFullName: Farm.GameData.Item.ItemEffectAnimFishedTable
+    TypeName: ItemEffectAnimFishedTable
+    IsEnabled: 1
   - TypeFullName: Farm.GameData.Item.ItemEffectImmediateTable
     TypeName: ItemEffectImmediateTable
     IsEnabled: 1

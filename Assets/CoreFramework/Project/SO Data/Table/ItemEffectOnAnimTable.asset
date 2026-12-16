@@ -19,7 +19,7 @@ MonoBehaviour:
     itemId: 0
     itemName: "\uAD2D\uC774"
     itemEffectId:
-      _id: 1
+      _id: 1000
     effectValues: 
     itemFK:
       _key: "0\x1F\uAD2D\uC774"

@@ -1,0 +1,38 @@
+{
+  "superKeys": [
+    [
+      "itemId"
+    ],
+    [
+      "itemName"
+    ],
+    [
+      "itemEffectId"
+    ],
+    [
+      "itemId",
+      "itemName"
+    ],
+    [
+      "itemId",
+      "itemEffectId"
+    ],
+    [
+      "itemName",
+      "itemEffectId"
+    ]
+  ],
+  "primaryKey": [
+    "itemId",
+    "itemEffectId"
+  ],
+  "foreignKeys": {
+    "itemFK": {
+      "columns": [
+        "itemId",
+        "itemName"
+      ],
+      "targetTable": "ItemTable.csv"
+    }
+  }
+}

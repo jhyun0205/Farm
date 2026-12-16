@@ -33,6 +33,8 @@ namespace Farm.Character
         // 테이블에서 현재 아이템과 연결된 이펙트를 즉시 조회하기 위한 핸들러
         private static readonly TableHandler<ItemEffectImmediateTable, ItemEffectRecord> _immediateEffectTable = new();
         private static readonly TableHandler<ItemEffectOnAnimTable, ItemIndexedEffectRecord> _onAnimEffectTable = new();
+        private static readonly TableHandler<ItemEffectAnimFishedTable, ItemEffectRecord> _animFishedEffectTable = new();
+
 
         ~CharacterActionController()
         {
@@ -218,6 +220,19 @@ namespace Farm.Character
                 return true;
             }
             return false;
+        }
+
+        public void OnAnimFinished()
+        {
+            if (currentItem == null || currentItem.IsEmpty()) return;
+
+            if (_animFishedEffectTable.TryGetReferencingRecords(ItemEffectAnimFishedTable.INDEX_EFFECT, currentItem.Record, out var effects))
+            {
+                for (int i = 0; i < effects.Count; i++)
+                {
+                    effects[i].ApplyEffect(character);
+                }
+            }
         }
     }
 }

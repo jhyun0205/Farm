@@ -62,8 +62,7 @@ AnimatorState:
   m_CycleOffset: 0
   m_Transitions:
   - {fileID: -1501655677361331947}
-  m_StateMachineBehaviours:
-  - {fileID: 8943539397488318784}
+  m_StateMachineBehaviours: []
   m_Position: {x: 50, y: 50, z: 0}
   m_IKOnFeet: 0
   m_WriteDefaultValues: 1
@@ -232,8 +231,7 @@ AnimatorState:
   m_CycleOffset: 0
   m_Transitions:
   - {fileID: -8150496139543028140}
-  m_StateMachineBehaviours:
-  - {fileID: -5535141451109781317}
+  m_StateMachineBehaviours: []
   m_Position: {x: 50, y: 50, z: 0}
   m_IKOnFeet: 0
   m_WriteDefaultValues: 1
@@ -337,18 +335,6 @@ AnimatorTransition:
   m_Mute: 0
   m_IsExit: 0
   serializedVersion: 1
---- !u!114 &-5535141451109781317
-MonoBehaviour:
-  m_ObjectHideFlags: 1
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 264c84d34034c6f0d528deae8a46d80b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1107 &-5011770197269647962
 AnimatorStateMachine:
   serializedVersion: 6
@@ -377,7 +363,9 @@ AnimatorStateMachine:
   - {fileID: 3424028303030864769}
   - {fileID: 892938507895553341}
   m_StateMachineTransitions: {}
-  m_StateMachineBehaviours: []
+  m_StateMachineBehaviours:
+  - {fileID: 7749631226936690448}
+  - {fileID: 761739878087862109}
   m_AnyStatePosition: {x: 210, y: -290, z: 0}
   m_EntryPosition: {x: -60, y: 90, z: 0}
   m_ExitPosition: {x: 550, y: 70, z: 0}
@@ -1114,6 +1102,18 @@ AnimatorState:
   m_MirrorParameter: 
   m_CycleOffsetParameter: 
   m_TimeParameter: 
+--- !u!114 &761739878087862109
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b5a37504f109ed4ab6b6d8ab84348b1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ItemAnimFinished
 --- !u!1109 &892938507895553341
 AnimatorTransition:
   m_ObjectHideFlags: 1
@@ -1156,6 +1156,9 @@ AnimatorStateMachine:
   m_AnyStateTransitions: []
   m_EntryTransitions: []
   m_StateMachineTransitions:
+  - first: {fileID: -2550277994677610315}
+    second:
+    - {fileID: 5871203727811886504}
   - first: {fileID: -1933429492209903505}
     second:
     - {fileID: -1141693236825534606}
@@ -1164,9 +1167,6 @@ AnimatorStateMachine:
   - first: {fileID: 1567492204831070245}
     second:
     - {fileID: 2168770852011417047}
-  - first: {fileID: -2550277994677610315}
-    second:
-    - {fileID: 5871203727811886504}
   m_StateMachineBehaviours: []
   m_AnyStatePosition: {x: 470, y: 30, z: 0}
   m_EntryPosition: {x: -40, y: 190, z: 0}
@@ -1827,18 +1827,6 @@ AnimatorStateTransition:
   m_InterruptionSource: 0
   m_OrderedInterruption: 1
   m_CanTransitionToSelf: 1
---- !u!114 &5934368957258369904
-MonoBehaviour:
-  m_ObjectHideFlags: 1
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 264c84d34034c6f0d528deae8a46d80b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1101 &6456105485356310687
 AnimatorStateTransition:
   m_ObjectHideFlags: 1
@@ -1879,8 +1867,7 @@ AnimatorState:
   m_CycleOffset: 0
   m_Transitions:
   - {fileID: 5690879953251553277}
-  m_StateMachineBehaviours:
-  - {fileID: 5934368957258369904}
+  m_StateMachineBehaviours: []
   m_Position: {x: 50, y: 50, z: 0}
   m_IKOnFeet: 0
   m_WriteDefaultValues: 1
@@ -1973,6 +1960,18 @@ AnimatorStateTransition:
   m_InterruptionSource: 0
   m_OrderedInterruption: 1
   m_CanTransitionToSelf: 1
+--- !u!114 &7749631226936690448
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 264c84d34034c6f0d528deae8a46d80b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Farm.Hoe.HoeStateBehaviour
 --- !u!206 &7811855464442023207
 BlendTree:
   m_ObjectHideFlags: 1
@@ -2047,18 +2046,6 @@ AnimatorState:
   m_MirrorParameter: 
   m_CycleOffsetParameter: 
   m_TimeParameter: 
---- !u!114 &8943539397488318784
-MonoBehaviour:
-  m_ObjectHideFlags: 1
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 264c84d34034c6f0d528deae8a46d80b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1102 &9172067688073738986
 AnimatorState:
   serializedVersion: 6

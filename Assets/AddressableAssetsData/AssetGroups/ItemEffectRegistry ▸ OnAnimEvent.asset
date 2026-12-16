@@ -10,13 +10,13 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
-  m_Name: "ItemEffectRegistry \u25B8 AnimStartEffect"
+  m_Name: "ItemEffectRegistry \u25B8 OnAnimEvent"
   m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
-  m_GroupName: "ItemEffectRegistry \u25B8 AnimStartEffect"
-  m_GUID: f52dd19b106055b42859b8f2df79a9eb
+  m_GroupName: "ItemEffectRegistry \u25B8 OnAnimEvent"
+  m_GUID: 7bb471e8f181c3b4f8a12d864782c53a
   m_SerializeEntries:
-  - m_GUID: 32475f4cce586c242b8ae87ad8c490a6
-    m_Address: Assets/AssetRegistryTarget/ItemEffectRegistry/1_AnimStartEffect/1_SimpleActionAnim.asset
+  - m_GUID: 29dd7a24f166c0e45936acfbc58a17bb
+    m_Address: Assets/AssetRegistryTarget/ItemEffectRegistry/1000_OnAnimEvent/1000_OnHoeUsed.asset
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -24,5 +24,5 @@ MonoBehaviour:
   m_Settings: {fileID: 11400000, guid: b631d96092f96e44c8799570322cd6c6, type: 2}
   m_SchemaSet:
     m_Schemas:
-    - {fileID: 11400000, guid: 8d8c5d4b7fcbad64d814f78e38347c7f, type: 2}
-    - {fileID: 11400000, guid: ce0de3e0a92b3374f961321ea5bec08a, type: 2}
+    - {fileID: 11400000, guid: d17e10c5a428e1e42b34a958b6937a40, type: 2}
+    - {fileID: 11400000, guid: ef1c28aca6b0c0a45b37b9ab40deaf44, type: 2}

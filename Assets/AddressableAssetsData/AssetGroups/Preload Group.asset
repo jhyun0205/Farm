@@ -87,6 +87,12 @@ MonoBehaviour:
     m_SerializedLabels:
     - Preload
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 884015dbd1c85f84e90cdf289afde541
+    m_Address: Assets/CoreFramework/Project/SO Data/Table/ItemEffectAnimFishedTable.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 9b222e25bca13ca4cb927cd7a7790b90
     m_Address: Assets/CoreFramework/Project/SO Data/Registry/ItemEffectRegistry.asset
     m_ReadOnly: 0
