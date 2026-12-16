@@ -15,18 +15,8 @@ MonoBehaviour:
   m_GroupName: "ItemEffectRegistry \u25B8 AnimStartEffect"
   m_GUID: f52dd19b106055b42859b8f2df79a9eb
   m_SerializeEntries:
-  - m_GUID: 22a9c463731ede346a8ef8737b91a43e
-    m_Address: Assets/AssetRegistryTarget/ItemEffectRegistry/1000_AnimStartEffect/1001_WateringAnimStart.asset
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 8ca91e3185a20f646b4f6edf63b4455f
-    m_Address: Assets/AssetRegistryTarget/ItemEffectRegistry/1000_AnimStartEffect/1000_HoeAnimStart.asset
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: cf9c7898ab5b3ea4aa4c7bfbdc32de7a
-    m_Address: Assets/AssetRegistryTarget/ItemEffectRegistry/1000_AnimStartEffect/1002_SickleAnimStart.asset
+  - m_GUID: 32475f4cce586c242b8ae87ad8c490a6
+    m_Address: Assets/AssetRegistryTarget/ItemEffectRegistry/1_AnimStartEffect/1_SimpleActionAnim.asset
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

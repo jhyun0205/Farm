@@ -14,9 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Farm.GameData.Item.ItemEffectRegistry
   _baseDirectory: Assets/AssetRegistryTarget/ItemEffectRegistry
   _entries:
-  - Id: 1000
-    PathDetail: 1000_AnimStartEffect/1000_HoeAnimStart.asset
-  - Id: 1001
-    PathDetail: 1000_AnimStartEffect/1001_WateringAnimStart.asset
-  - Id: 1002
-    PathDetail: 1000_AnimStartEffect/1002_SickleAnimStart.asset
+  - Id: 1
+    PathDetail: 1_AnimStartEffect/1_SimpleActionAnim.asset

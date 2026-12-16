@@ -4,11 +4,11 @@ namespace Farm.GameData.Item
 {
     public static class ItemEffectImmediateTableKeys
     {
-        /// <summary> Key: "0괭이1000" </summary>
-        public const ulong _0_괭이_1000 = 13290603582140803219UL;
-        /// <summary> Key: "10물뿌리개1002" </summary>
-        public const ulong _10_물뿌리개_1002 = 102673634355962459UL;
-        /// <summary> Key: "20낫1001" </summary>
-        public const ulong _20_낫_1001 = 16759323472518932459UL;
+        /// <summary> Key: "0괭이1" </summary>
+        public const ulong _0_괭이_1 = 17588919751532896945UL;
+        /// <summary> Key: "10물뿌리개1" </summary>
+        public const ulong _10_물뿌리개_1 = 18311221693231954998UL;
+        /// <summary> Key: "20낫1" </summary>
+        public const ulong _20_낫_1 = 12133660281095665787UL;
     }
 }

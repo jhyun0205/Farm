@@ -29,7 +29,13 @@ namespace Farm.GameData.Item
         {
             if (itemFK.Get() is ItemRecord item)
             {
-                itemEffectId.Get().Apply(character, item, effectValues);
+                ItemEffect itemEffect = itemEffectId.Get();
+                if(itemEffect == null)
+                {
+                    LogHelper.LogWarning($"{nameof(ApplyEffect)}: {nameof(itemEffectId)}.{nameof(itemEffectId.Get)} 실패");
+                    return;
+                }
+                itemEffect.Apply(character, item, effectValues);
             }
             else
             {

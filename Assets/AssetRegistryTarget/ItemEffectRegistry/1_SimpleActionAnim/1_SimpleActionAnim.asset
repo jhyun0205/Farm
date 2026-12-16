@@ -9,6 +9,6 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1e4c739f9e019a7438822a545759a117, type: 3}
-  m_Name: 1002_SickleAnimStart
-  m_EditorClassIdentifier: Assembly-CSharp::Farm.GameData.Item.SickleAnimStart
+  m_Script: {fileID: 11500000, guid: 53f45603139aec54f9c3dc98fe4c632d, type: 3}
+  m_Name: 1_SimpleActionAnim
+  m_EditorClassIdentifier: Assembly-CSharp::Farm.GameData.Item.SimpleActionAnim

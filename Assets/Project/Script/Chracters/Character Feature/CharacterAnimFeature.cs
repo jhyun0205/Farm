@@ -17,9 +17,9 @@ namespace Farm.Character
         int Hash_FishCatch;
         int Hash_FishMiss;
         int Hash_ChangeSubState;
-        int Hash_Hoe;
-        int Hash_Sickle;
-        int Hash_Wartering;
+
+        int Hash_SimpleAction;
+        int Hash_SimpleActionId;
 
         protected override void OnInitialized()
         {
@@ -38,9 +38,9 @@ namespace Farm.Character
             Hash_FishCatch = Animator.StringToHash("FishCatch");
             Hash_FishMiss = Animator.StringToHash("FishMiss");
             Hash_ChangeSubState = Animator.StringToHash("ChangeSubState");
-            Hash_Hoe = Animator.StringToHash("Hoe");
-            Hash_Sickle = Animator.StringToHash("Sickle");
-            Hash_Wartering = Animator.StringToHash("Wartering");
+
+            Hash_SimpleAction = Animator.StringToHash("SimpleAction");
+            Hash_SimpleActionId = Animator.StringToHash("SimpleActionId");
         }
 
         // 이동 잠금 여부 확인용 (괭이질/낚시 등 액션 중에는 바라보는 방향 고정)
@@ -63,24 +63,12 @@ namespace Farm.Character
         public void SetFishCatch() => SetParam(Hash_FishCatch);
         public void SetFishMiss() => SetParam(Hash_FishMiss);
 
-        // 괭이질: Bare Hands 서브스테이트머신을 빠져나오는 게이트(ChangeSubState)와
-        // Hoe 서브스테이트머신으로 들어가는 트리거(Hoe)를 같이 발동
-        public void PlayHoe()
-        {
-            SetParam(Hash_ChangeSubState);
-            SetParam(Hash_Hoe);
-        }
 
-        public void PlaySickle()
+        public void PlaySimpleAction(int actionId)
         {
             SetParam(Hash_ChangeSubState);
-            SetParam(Hash_Sickle);
-        }
-
-        public void PlayWartering()
-        {
-            SetParam(Hash_ChangeSubState);
-            SetParam(Hash_Wartering);
+            SetParam(Hash_SimpleActionId, actionId);
+            SetParam(Hash_SimpleAction);
         }
 
     }
