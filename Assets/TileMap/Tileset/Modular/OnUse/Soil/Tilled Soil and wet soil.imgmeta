@@ -1,0 +1,12 @@
+{
+  "image_path": "Tilled Soil and wet soil.png",
+  "image_width": 384,
+  "image_height": 128,
+  "export_config": {
+    "output_dir": "output",
+    "separator": "_",
+    "padding_digits": 2,
+    "skip_transparent_tiles": true
+  },
+  "regions": []
+}
