@@ -129,6 +129,8 @@ namespace Farm.Character
         {
             if (currentItem == null || currentItem.IsEmpty()) return;
 
+            _tileChecker?.TryCacheCurrentTargetCell(out _, requireInRange: true);
+
             // 1. 기존 즉시 발동 이펙트 처리
             if (_immediateEffectTable.TryGetReferencingRecords(ItemEffectImmediateTable.INDEX_EFFECT, currentItem.Record, out var effects))
             {
@@ -233,6 +235,8 @@ namespace Farm.Character
                     effects[i].ApplyEffect(character);
                 }
             }
+
+            _tileChecker?.ClearCachedTargetCell();
         }
     }
 }

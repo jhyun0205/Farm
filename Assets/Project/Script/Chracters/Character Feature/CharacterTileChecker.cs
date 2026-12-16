@@ -26,11 +26,20 @@ namespace Farm.Character
         [SerializeField] private InventoryRangeBinder _rangeBinder = new();
 
         private ITileGridQuery _gridQuery;
+        private ITileGridMutator _gridMutator;
         private CellChangeDetector _cellDetector;
         private CharacterMoveFeature _moveFeature;
 
         // 현재 사용 중인 타일맵 (targetTilemap 대체: 런타임에 동적 주입됨)
         private Vector3 tileMarkerPos; // 타일마커의 현재 위치
+
+        // 외부(ItemEffect 등)에서 타일 조회 및 변이에 접근하기 위한 읽기 전용 프로퍼티
+        public ITileGridQuery GridQuery => _gridQuery;
+        public ITileGridMutator GridMutator => _gridMutator;
+
+        // 액션 시작 시점에 고정(캐싱)해 두는 타겟 셀 정보
+        public bool HasCachedTargetCell { get; private set; }
+        public Vector2Int CachedTargetCell { get; private set; }
 
         // IPlayerActor 규격 구현
         public Vector2Int CurrentCell => _gridQuery != null ? _gridQuery.WorldToCell(Host.transform.position) : Vector2Int.zero;
@@ -61,17 +70,65 @@ namespace Farm.Character
             EventBus<ManualMoveInputDetectedEvent>.Unsubscribe(OnManualMoveInput);
             _rangeBinder.Unbind();
             CancelAutoMovement(); // 오브젝트가 풀로 돌아갈 때 이동 상태 초기화
+            ClearCachedTargetCell();
         }
 
         /// <summary>
         /// 외부(TileManager 등)에서 코어 타일 데이터 참조를 주입
         /// </summary>
-        public void InjectTileSystem(ITileGridQuery gridQuery, TileDataProvider dataProvider)
+        public void InjectTileSystem(ITileGridQuery gridQuery, ITileGridMutator gridMutator, TileDataProvider dataProvider)
         {
             _gridQuery = gridQuery;
+            _gridMutator = gridMutator;
             _cellDetector = new CellChangeDetector(_gridQuery);
             _rangeBinder.Initialize(Host, dataProvider);
             _rangeBinder.Bind();
+        }
+
+        /// <summary>
+        /// 아이템 사용(애니메이션 시작) 시점의 마우스 커서 셀 좌표를 캐싱합니다.
+        /// (requireInRange가 true면 현재 장착 아이템 사거리 밖 클릭 시 캐싱 실패 반환)
+        /// </summary>
+        public bool TryCacheCurrentTargetCell(out Vector2Int targetCell, bool requireInRange = true)
+        {
+            targetCell = Vector2Int.zero;
+
+            if (_gridQuery == null || Mouse.current == null || Camera.main == null)
+            {
+                return false;
+            }
+
+            Vector2 screenPos = Mouse.current.position.ReadValue();
+            Vector3 mouseWorldPos = Camera.main.ScreenToWorldPoint(screenPos);
+            Vector2Int cellPos = _gridQuery.WorldToCell(mouseWorldPos);
+
+            if (requireInRange && !_gridQuery.IsWithinSquareRange(CurrentCell, cellPos, _rangeBinder.CurrentRange))
+            {
+                return false;
+            }
+
+            CachedTargetCell = cellPos;
+            HasCachedTargetCell = true;
+            targetCell = cellPos;
+            return true;
+        }
+
+        /// <summary>
+        /// 추후 FSM 등에서 계산된 특정 셀을 타겟으로 직접 고정할 때 사용합니다.
+        /// </summary>
+        public void SetCachedTargetCell(Vector2Int targetCell)
+        {
+            CachedTargetCell = targetCell;
+            HasCachedTargetCell = true;
+        }
+
+        /// <summary>
+        /// 애니메이션 종료 또는 액션 취소 시 캐싱된 셀 좌표를 비웁니다.
+        /// </summary>
+        public void ClearCachedTargetCell()
+        {
+            HasCachedTargetCell = false;
+            CachedTargetCell = Vector2Int.zero;
         }
 
         public void Tick(float deltaTime)
