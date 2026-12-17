@@ -304,7 +304,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eb48350542d753d4f842a9bf02b1ea46, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Farm.Systems.TileContent.TileGridRenderer
-  _tilemap: {fileID: 851493511}
+  _layerTilemaps: []
 --- !u!1 &1513291852
 GameObject:
   m_ObjectHideFlags: 0
@@ -336,10 +336,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Farm.Systems.TileContent.Tests.MockTileGridTestRunner
   _tilemap: {fileID: 851493511}
   _mainCamera: {fileID: 1645992389}
+  _checkerView: {fileID: 0}
+  _gridWidth: 100
+  _gridHeight: 100
   _mockTileId: 999
   _ruleType: 2
   _mockSprites:
-  - {fileID: 21300000, guid: 8ac7844750b48b84ba848e68817c0447, type: 2}
+  - {fileID: 21300000, guid: fba9ca94ec2ee544685125502e9416ff, type: 2}
 --- !u!4 &1513291854
 Transform:
   m_ObjectHideFlags: 0
@@ -508,7 +511,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1677503925
 MonoBehaviour:
   m_ObjectHideFlags: 0

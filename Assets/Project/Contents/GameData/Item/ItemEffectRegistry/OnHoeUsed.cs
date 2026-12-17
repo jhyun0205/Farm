@@ -12,7 +12,7 @@ namespace Farm.GameData.Item.Hoe
         [Tooltip("기존 바닥 타일이 위치한 레이어 인덱스 (유지 대상)")]
         [SerializeField] private byte _groundLayerIndex = 0;
 
-        [Tooltip("경작지 타일을 새로 덮어씌울 상위 레이어 인덱스")]
+        [Tooltip("경작지 타일을 새로 덮어씌울 상위 레이어 인덱스 (TileMetaTable의 경작지 레이어와 일치 필요)")]
         [SerializeField] private byte _plowedLayerIndex = 1;
 
         [Header("Rule Settings")]
@@ -67,7 +67,8 @@ namespace Farm.GameData.Item.Hoe
             }
 
             // 3. 기존 바닥 타일은 유지한 채 상위 레이어(1)에 경작지 오토타일 설치
-            if (mutator.PlaceTileWithRules(targetCell, _plowedLayerIndex, _plowedTileId))
+            // (실제 배치 레이어는 GridStorage 내부에서 _plowedTileId의 TileMetaTable 정보로 결정됨)
+            if (mutator.PlaceTileWithRules(targetCell, _plowedTileId))
             {
                 LogHelper.Log($"Hoe 사용 효과 적용: {targetCell} (Layer {_plowedLayerIndex}) 경작 완료");
             }

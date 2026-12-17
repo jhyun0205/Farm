@@ -15,6 +15,7 @@ namespace Farm.Systems.TileContent
         [Header("Grid Settings")]
         [SerializeField] private Vector2Int _gridOrigin = new Vector2Int(-50, -50);
         [SerializeField] private Vector2Int _gridSize = new Vector2Int(100, 100);
+        [SerializeField] private Vector3 _worldOrigin = Vector3.zero;
         [SerializeField] private Vector2 _cellSize = Vector2.one;
         [SerializeField] private byte _layerCount = 3; // 0: 바닥(Ground), 1: 경작지(Plowed), 2: 상단 장애물/작물
 
@@ -47,7 +48,14 @@ namespace Farm.Systems.TileContent
         {
             _dataProvider = new TileDataProvider();
             // 프로젝트의 실제 GridStorage 생성자 시그니처에 맞춰 인자 조정
-            _gridStorage = new GridStorage(_gridOrigin, _gridSize, _cellSize, _layerCount, _dataProvider);
+            _gridStorage = new GridStorage(
+                width: _gridSize.x,
+                height: _gridSize.y,
+                layerCount: _layerCount,
+                origin: _gridOrigin,
+                dataProvider: _dataProvider,
+                worldOrigin: _worldOrigin,
+                cellSize: _cellSize);
 
             if (_gridRenderer != null)
             {
