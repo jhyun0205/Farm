@@ -21,15 +21,12 @@ namespace Farm.GameData.Item.Hoe
         [Tooltip("경작 가능한 바닥 타일의 카테고리 조건 (None이면 바닥 타일 존재 여부만 검사)")]
         [SerializeField] private TileCategory _requiredGroundCategory = TileCategory.Farmable;
 
-        [Tooltip("설치할 경작지 타일 레코드 (TileMetaTable)")]
-        [SerializeField] private ForeignKey<TileMetaRecord, TileMetaTable> _plowedTileFK;
-
         public override void Apply(BaseCharacter character, ItemRecord item, int[] effectValue = null)
         {
             if (character == null) return;
 
-            // ForeignKey가 class인 경우 _plowedTileFK?.TargetHashedPK ?? 0UL 형태로 사용
-            ulong plowedTileId = _plowedTileFK.TargetHashedPK;
+            // TODO: 하드코딩 방지 계획
+            ulong plowedTileId = TileMetaTableKeys._2_경작된_땅; 
             if (plowedTileId == 0)
             {
                 LogHelper.LogWarning($"[{name}] 설치할 경작지 타일(_plowedTileFK)이 설정되지 않았습니다.");

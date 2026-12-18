@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using CoreEngine.GameData;
+using CoreEngine.Helpers;
 using CoreEngine.TileSystem.Contracts;
 using Farm.GameData.Item;
 using UnityEngine;
@@ -97,7 +98,14 @@ namespace Farm.GameData.Tile
                 TileRuleSpriteRecord rec = records[i];
                 if (rec.MaskIndex < sprites.Length)
                 {
-                    sprites[rec.MaskIndex] = rec.TileSprite;
+                    Sprite sprite = rec.TileSpriteId.Get();
+                    if (sprite == null)
+                    {
+                        LogHelper.LogWarning($"Asset을 불러오는데 실패했습니다. " +
+                            $"\nTileSpriteId:{rec.TileSpriteId.ID}");
+                        continue;
+                    }
+                    sprites[rec.MaskIndex] = rec.TileSpriteId.Get();
                 }
             }
 

@@ -12,15 +12,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4234f8cbce452dc4393962ea19cf7bf1, type: 3}
   m_Name: TileRuleSpriteTable
   m_EditorClassIdentifier: Assembly-CSharp::Farm.GameData.Tile.TileRuleSpriteTable
-  _preloadCommands: []
+  _preloadCommands:
+  - rid: 5935970120260649047
   _table:
   - _hash: 607798686120097747
     _primarykey: "1\x1F0"
     tileId: 1
     tileName: "\uC77C\uBC18\uB545"
     maskIndex: 0
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 20000
     tileFK:
       _key: "1\x1F\uC77C\uBC18\uB545"
       _hash: 1857051284255711274
@@ -29,8 +30,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 0
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100000
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -39,8 +40,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 1
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100001
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -49,8 +50,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 2
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100002
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -59,8 +60,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 3
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100003
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -69,8 +70,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 4
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100004
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -79,8 +80,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 5
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100005
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -89,8 +90,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 6
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100006
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -99,8 +100,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 7
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100007
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -109,8 +110,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 8
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100008
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -119,8 +120,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 9
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100009
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -129,8 +130,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 10
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100010
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -139,8 +140,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 11
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100011
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -149,8 +150,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 12
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100012
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -159,8 +160,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 13
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100013
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -169,8 +170,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 14
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100014
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -179,8 +180,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 15
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100015
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -189,8 +190,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 16
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100016
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -199,8 +200,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 17
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100017
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -209,8 +210,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 18
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100018
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -219,8 +220,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 19
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100019
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -229,8 +230,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 20
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100020
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -239,8 +240,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 21
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100021
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -249,8 +250,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 22
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100022
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -259,8 +260,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 23
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100023
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -269,8 +270,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 24
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100024
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -279,8 +280,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 25
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100025
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -289,8 +290,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 26
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100026
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -299,8 +300,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 27
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100027
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -309,8 +310,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 28
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100028
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -319,8 +320,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 29
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100029
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -329,8 +330,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 30
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100030
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -339,8 +340,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 31
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100031
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -349,8 +350,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 32
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100032
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -359,8 +360,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 33
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100033
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -369,8 +370,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 34
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100034
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -379,8 +380,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 35
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100035
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -389,8 +390,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 36
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100036
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -399,8 +400,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 37
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100037
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -409,8 +410,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 38
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100038
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -419,8 +420,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 39
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100039
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -429,8 +430,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 40
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100040
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -439,8 +440,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 41
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100041
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -449,8 +450,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 42
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100042
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -459,8 +460,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 43
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100043
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -469,8 +470,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 44
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100044
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -479,8 +480,8 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 45
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100045
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
@@ -489,11 +490,15 @@ MonoBehaviour:
     tileId: 2
     tileName: "\uACBD\uC791\uB41C \uB545"
     maskIndex: 46
-    spriteAssetId:
-      _id: 0
+    tileSpriteId:
+      _id: 100046
     tileFK:
       _key: "2\x1F\uACBD\uC791\uB41C \uB545"
       _hash: 12047767326336338682
   references:
     version: 2
-    RefIds: []
+    RefIds:
+    - rid: 5935970120260649047
+      type: {class: 'AssetPreloadCommand`2[[UnityEngine.Sprite, UnityEngine.CoreModule],[Farm.GameData.SpriteRegistry, Assembly-CSharp]]', ns: CoreEngine.GameData, asm: CoreEngine}
+      data:
+        ids: 204e000000000000a086010000000000a186010000000000a286010000000000a386010000000000a486010000000000a586010000000000a686010000000000a786010000000000a886010000000000a986010000000000aa86010000000000ab86010000000000ac86010000000000ad86010000000000ae86010000000000af86010000000000b086010000000000b186010000000000b286010000000000b386010000000000b486010000000000b586010000000000b686010000000000b786010000000000b886010000000000b986010000000000ba86010000000000bb86010000000000bc86010000000000bd86010000000000be86010000000000bf86010000000000c086010000000000c186010000000000c286010000000000c386010000000000c486010000000000c586010000000000c686010000000000c786010000000000c886010000000000c986010000000000ca86010000000000cb86010000000000cc86010000000000cd86010000000000ce86010000000000

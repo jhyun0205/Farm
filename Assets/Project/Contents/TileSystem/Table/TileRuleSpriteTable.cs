@@ -16,7 +16,7 @@ namespace Farm.GameData.Tile
         [TableColumn, SerializeField] protected int tileId;
         [TableColumn, SerializeField] protected string tileName;
         [TableColumn, SerializeField] protected byte maskIndex;
-        [TableColumn, SerializeField] protected TileSpriteId spriteAssetId;
+        [TableColumn, SerializeField] protected TileSpriteId tileSpriteId;
         [SerializeField] protected TileFK tileFK;
 
         #endregion
@@ -24,7 +24,7 @@ namespace Farm.GameData.Tile
         public int TileId => tileId;
         public string TileName => tileName;
         public byte MaskIndex => maskIndex;
-        public Sprite TileSprite => spriteAssetId.Get();
+        public TileSpriteId TileSpriteId => tileSpriteId;
         public TileFK TileFK => tileFK;
     }
 

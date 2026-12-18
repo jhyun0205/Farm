@@ -22,7 +22,7 @@ namespace Farm.Systems.TileContent
         public Tilemap Tilemap;
 
         [Tooltip("해당 타일맵에 타일이 존재하는 셀에 일괄 등록할 TileMetaTable 레코드")]
-        public ForeignKey<TileMetaRecord, TileMetaTable> TileFK;
+        public ulong TileId;
     }
 
     /// <summary>
@@ -53,13 +53,15 @@ namespace Farm.Systems.TileContent
         public GridStorage GridStorage => _gridStorage;
         public TileDataProvider DataProvider => _dataProvider;
 
-        private void OnEnable()
+        protected override void OnEnable()
         {
+            base.OnEnable();
             EventBus<CharacterRequestEvent>.Subscribe(OnCharacterRequest);
         }
 
-        private void OnDisable()
+        protected override void OnDisable()
         {
+            base.OnDisable();
             EventBus<CharacterRequestEvent>.Unsubscribe(OnCharacterRequest);
         }
 
@@ -169,8 +171,7 @@ namespace Farm.Systems.TileContent
                 InitialTilemapBinding binding = _initialTilemaps[i];
                 if (binding.Tilemap == null) continue;
 
-                // ForeignKey가 class인 경우 binding.TileFK?.TargetHashedPK ?? 0UL 형태로 사용
-                ulong tileId = binding.TileFK.TargetHashedPK;
+                ulong tileId = binding.TileId;
                 if (tileId == 0)
                 {
                     LogHelper.LogWarning(
