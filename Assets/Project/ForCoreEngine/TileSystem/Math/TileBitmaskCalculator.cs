@@ -8,14 +8,14 @@ namespace CoreEngine.TileSystem.Math
     /// </summary>
     public static class TileBitmaskCalculator
     {
-        private const byte BIT_N    = 1 << 0; // 1   (0000_0001)
-        private const byte BIT_NE   = 1 << 1; // 2   (0000_0010)
-        private const byte BIT_E    = 1 << 2; // 4   (0000_0100)
-        private const byte BIT_SE   = 1 << 3; // 8   (0000_1000)
-        private const byte BIT_S    = 1 << 4; // 16  (0001_0000)
-        private const byte BIT_SW   = 1 << 5; // 32  (0010_0000)
-        private const byte BIT_W    = 1 << 6; // 64  (0100_0000)
-        private const byte BIT_NW   = 1 << 7; // 128 (1000_0000)
+        private const byte BIT_N = 1 << 0; // 1   (0000_0001)
+        private const byte BIT_NE = 1 << 1; // 2   (0000_0010)
+        private const byte BIT_E = 1 << 2; // 4   (0000_0100)
+        private const byte BIT_SE = 1 << 3; // 8   (0000_1000)
+        private const byte BIT_S = 1 << 4; // 16  (0001_0000)
+        private const byte BIT_SW = 1 << 5; // 32  (0010_0000)
+        private const byte BIT_W = 1 << 6; // 64  (0100_0000)
+        private const byte BIT_NW = 1 << 7; // 128 (1000_0000)
 
         // 직교 4방향 일괄 추출 마스크 (0101_0101 = 85)
         private const byte BITMASK_NESW = BIT_N | BIT_E | BIT_S | BIT_W;
@@ -26,7 +26,7 @@ namespace CoreEngine.TileSystem.Math
         private const byte BITMASK_SW = BIT_S | BIT_W | BIT_SW;
         private const byte BITMASK_NW = BIT_W | BIT_N | BIT_NW;
 
-        // 8방향 게이팅 비트마스크(0~255)를 스프라이트 배열 인덱스(0~46)로 압축하는 룩업 테이블
+        // 8방향 원시 비트마스크(0~255)를 게이팅 결과에 맞는 스프라이트 배열 인덱스(0~46)로 즉시 변환하는 룩업 테이블
         private static readonly byte[] Blob47LookupTable = InitializeBlob47Lookup();
 
         /// <summary>
@@ -34,7 +34,6 @@ namespace CoreEngine.TileSystem.Math
         /// </summary>
         public static Vector2Int GetOffset(GridDirection direction)
         {
-            // 기존 내부 배열 대신 공통 방향 배열(TileDirections.Clockwise8)을 참조
             return TileDirections.Clockwise8[(int)direction];
         }
 
@@ -58,8 +57,8 @@ namespace CoreEngine.TileSystem.Math
             }
 
             // 8방향 대각선 게이팅 모드 (Blob8: 0 ~ 46 연속 인덱스 반환)
-            byte gatedMask = ApplyDiagonalGating(raw8BitMask);
-            return Blob47LookupTable[gatedMask];
+            // LUT 2차 패스에 게이팅 결과가 사전 반영되어 있으므로 원시 마스크로 직접 조회
+            return Blob47LookupTable[raw8BitMask];
         }
 
         /// <summary>
@@ -83,20 +82,68 @@ namespace CoreEngine.TileSystem.Math
 
         private static byte[] InitializeBlob47Lookup()
         {
-            byte[] table = new byte[256];
-            byte nextIndex = 0;
-
-            // 1차 패스: 게이팅 전후 값이 동일한 '순수 유효 패턴(정확히 47개)'에 0 ~ 46 인덱스를 순차 부여
-            for (int i = 0; i < 256; i++)
+            // 타일셋 00~46 스프라이트 번호 순서와 1:1 일치하는 게이팅 완료 47패턴 테이블
+            byte[] orderedPatterns =
             {
-                byte raw = (byte)i;
-                if (ApplyDiagonalGating(raw) == raw)
-                {
-                    table[i] = nextIndex++;
-                }
+                0,                                                                              // 00: 단독
+                BIT_N,                                                                          // 01: N
+                BIT_E,                                                                          // 02: E
+                BIT_S,                                                                          // 03: S
+                BIT_W,                                                                          // 04: W
+                BIT_N | BIT_S,                                                                  // 05: N, S
+                BIT_E | BIT_W,                                                                  // 06: E, W
+                BIT_N | BIT_E,                                                                  // 07: N, E
+                BIT_N | BIT_E | BIT_NE,                                                         // 08: N, E, NE
+                BIT_E | BIT_S,                                                                  // 09: E, S
+                BIT_E | BIT_S | BIT_SE,                                                         // 10: E, S, SE
+                BIT_S | BIT_W,                                                                  // 11: S, W
+                BIT_S | BIT_W | BIT_SW,                                                         // 12: S, W, SW
+                BIT_N | BIT_W,                                                                  // 13: N, W
+                BIT_N | BIT_W | BIT_NW,                                                         // 14: N, W, NW
+                BIT_N | BIT_E | BIT_S,                                                          // 15: N, E, S
+                BIT_N | BIT_E | BIT_S | BIT_NE,                                                 // 16: N, E, S, NE
+                BIT_N | BIT_E | BIT_S | BIT_SE,                                                 // 17: N, E, S, SE
+                BIT_N | BIT_E | BIT_S | BIT_NE | BIT_SE,                                        // 18: N, E, S, NE, SE
+                BIT_E | BIT_S | BIT_W,                                                          // 19: E, S, W
+                BIT_E | BIT_S | BIT_W | BIT_SE,                                                 // 20: E, S, W, SE
+                BIT_E | BIT_S | BIT_W | BIT_SW,                                                 // 21: E, S, W, SW
+                BIT_E | BIT_S | BIT_W | BIT_SE | BIT_SW,                                        // 22: E, S, W, SE, SW
+                BIT_N | BIT_S | BIT_W,                                                          // 23: N, S, W
+                BIT_N | BIT_S | BIT_W | BIT_SW,                                                 // 24: N, S, W, SW
+                BIT_N | BIT_S | BIT_W | BIT_NW,                                                 // 25: N, S, W, NW
+                BIT_N | BIT_S | BIT_W | BIT_SW | BIT_NW,                                        // 26: N, S, W, SW, NW
+                BIT_N | BIT_E | BIT_W,                                                          // 27: N, E, W
+                BIT_N | BIT_E | BIT_W | BIT_NW,                                                 // 28: N, E, W, NW
+                BIT_N | BIT_E | BIT_W | BIT_NE,                                                 // 29: N, E, W, NE
+                BIT_N | BIT_E | BIT_W | BIT_NE | BIT_NW,                                        // 30: N, E, W, NE, NW
+                BIT_N | BIT_E | BIT_S | BIT_W,                                                  // 31: N, E, S, W
+                BIT_N | BIT_E | BIT_S | BIT_W | BIT_NE,                                         // 32: N, E, S, W, NE
+                BIT_N | BIT_E | BIT_S | BIT_W | BIT_SE,                                         // 33: N, E, S, W, SE
+                BIT_N | BIT_E | BIT_S | BIT_W | BIT_SW,                                         // 34: N, E, S, W, SW
+                BIT_N | BIT_E | BIT_S | BIT_W | BIT_NW,                                         // 35: N, E, S, W, NW
+                BIT_N | BIT_E | BIT_S | BIT_W | BIT_NE | BIT_SE,                                // 36: N, E, S, W, NE, SE
+                BIT_N | BIT_E | BIT_S | BIT_W | BIT_SE | BIT_SW,                                // 37: N, E, S, W, SE, SW
+                BIT_N | BIT_E | BIT_S | BIT_W | BIT_SW | BIT_NW,                                // 38: N, E, S, W, SW, NW
+                BIT_N | BIT_E | BIT_S | BIT_W | BIT_NE | BIT_NW,                                // 39: N, E, S, W, NE, NW
+                BIT_N | BIT_E | BIT_S | BIT_W | BIT_NE | BIT_SW,                                // 40: N, E, S, W, NE, SW
+                BIT_N | BIT_E | BIT_S | BIT_W | BIT_SE | BIT_NW,                                // 41: N, E, S, W, SE, NW
+                BIT_N | BIT_E | BIT_S | BIT_W | BIT_NE | BIT_SE | BIT_SW,                       // 42: N, E, S, W, NE, SE, SW
+                BIT_N | BIT_E | BIT_S | BIT_W | BIT_SE | BIT_SW | BIT_NW,                       // 43: N, E, S, W, SE, SW, NW
+                BIT_N | BIT_E | BIT_S | BIT_W | BIT_NE | BIT_SW | BIT_NW,                       // 44: N, E, S, W, NE, SW, NW
+                BIT_N | BIT_E | BIT_S | BIT_W | BIT_NE | BIT_SE | BIT_NW,                       // 45: N, E, S, W, NE, SE, NW
+                BIT_N | BIT_E | BIT_S | BIT_W | BIT_NE | BIT_SE | BIT_SW | BIT_NW               // 46: ALL
+            };
+
+            byte[] table = new byte[256];
+
+            // 1차 패스: 타일셋 번호 순서대로 47개 순수 유효 패턴의 인덱스를 등록
+            for (byte spriteIndex = 0; spriteIndex < orderedPatterns.Length; spriteIndex++)
+            {
+                byte validPattern = orderedPatterns[spriteIndex];
+                table[validPattern] = spriteIndex;
             }
 
-            // 2차 패스: 게이팅으로 잘려나갈 비트가 섞인 나머지 입력값들도 게이팅된 결과 인덱스로 안전하게 매핑
+            // 2차 패스: 게이팅으로 잘려나갈 비트가 섞인 나머지 입력값들도 동일한 스프라이트 인덱스로 매핑
             for (int i = 0; i < 256; i++)
             {
                 byte gated = ApplyDiagonalGating((byte)i);
