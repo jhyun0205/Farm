@@ -346,10 +346,10 @@ AnimatorStateMachine:
   m_ChildStates:
   - serializedVersion: 1
     m_State: {fileID: -8681832470931053382}
-    m_Position: {x: 240, y: 170, z: 0}
+    m_Position: {x: 240, y: 110, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 6682653873517377688}
-    m_Position: {x: 240, y: 100, z: 0}
+    m_Position: {x: 240, y: 180, z: 0}
   - serializedVersion: 1
     m_State: {fileID: -7119280638851504511}
     m_Position: {x: 240, y: 30, z: 0}
@@ -360,8 +360,8 @@ AnimatorStateMachine:
   m_AnyStateTransitions: []
   m_EntryTransitions:
   - {fileID: -5590376111497171097}
-  - {fileID: 3424028303030864769}
   - {fileID: 892938507895553341}
+  - {fileID: 3424028303030864769}
   m_StateMachineTransitions: {}
   m_StateMachineBehaviours:
   - {fileID: 7749631226936690448}
@@ -1124,7 +1124,7 @@ AnimatorTransition:
   m_Conditions:
   - m_ConditionMode: 6
     m_ConditionEvent: SimpleActionId
-    m_EventTreshold: 20
+    m_EventTreshold: 10
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: -8681832470931053382}
   m_Solo: 0
@@ -1156,9 +1156,6 @@ AnimatorStateMachine:
   m_AnyStateTransitions: []
   m_EntryTransitions: []
   m_StateMachineTransitions:
-  - first: {fileID: -2550277994677610315}
-    second:
-    - {fileID: 5871203727811886504}
   - first: {fileID: -1933429492209903505}
     second:
     - {fileID: -1141693236825534606}
@@ -1167,6 +1164,9 @@ AnimatorStateMachine:
   - first: {fileID: 1567492204831070245}
     second:
     - {fileID: 2168770852011417047}
+  - first: {fileID: -2550277994677610315}
+    second:
+    - {fileID: 5871203727811886504}
   m_StateMachineBehaviours: []
   m_AnyStatePosition: {x: 470, y: 30, z: 0}
   m_EntryPosition: {x: -40, y: 190, z: 0}
@@ -1590,7 +1590,7 @@ AnimatorTransition:
   m_Conditions:
   - m_ConditionMode: 6
     m_ConditionEvent: SimpleActionId
-    m_EventTreshold: 10
+    m_EventTreshold: 20
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: 6682653873517377688}
   m_Solo: 0

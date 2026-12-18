@@ -1,6 +1,7 @@
 using CoreEngine.CameraSystem;
 using CoreEngine.EventBus;
 using CoreEngine.Pool;
+using Farm.Systems.TileContent;
 using System.Collections;
 using UnityEngine;
 
@@ -32,6 +33,9 @@ namespace Farm.Character
 
             EventBus<SwitchCameraEvent>.Publish(
                 new SwitchCameraEvent(cameraType, null));
+
+            FarmTileCheckerView tileCheckerView = FindAnyObjectByType<FarmTileCheckerView>();
+            tileChecker._cursorView = tileCheckerView;
         }
 
         public override void OnDespawn()

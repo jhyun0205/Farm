@@ -6,6 +6,7 @@ using UnityEngine;
 namespace Farm.GameData.Tile
 {
     using TileSpriteId = AssetId<Sprite, SpriteRegistry>;
+    using TileFK = ForeignKey<TileMetaRecord, TileMetaTable>;
 
     [Serializable]
     public class TileRuleSpriteRecord : BaseRecord
@@ -14,17 +15,17 @@ namespace Farm.GameData.Tile
 
         [TableColumn, SerializeField] protected int tileId;
         [TableColumn, SerializeField] protected string tileName;
-        [SerializeField] protected ForeignKey<TileMetaRecord, TileMetaTable> tileFK;
         [TableColumn, SerializeField] protected byte maskIndex;
         [TableColumn, SerializeField] protected TileSpriteId spriteAssetId;
+        [SerializeField] protected TileFK tileFK;
 
         #endregion
 
         public int TileId => tileId;
         public string TileName => tileName;
-        public ForeignKey<TileMetaRecord, TileMetaTable> TileFK => tileFK;
         public byte MaskIndex => maskIndex;
         public Sprite TileSprite => spriteAssetId.Get();
+        public TileFK TileFK => tileFK;
     }
 
     public class TileRuleSpriteTable : BaseTable<TileRuleSpriteRecord>

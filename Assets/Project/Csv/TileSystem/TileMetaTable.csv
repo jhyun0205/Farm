@@ -1,0 +1,3 @@
+{id/int/UNIQUE},{name/string},{layerIndex/int},{categoryMask/int},{connectGroupId/int},{ruleType/enum},{maxDurability/int}
+1,일반땅,0,1,0,,1
+2,경작된 땅,1,6,10,Blob8,1

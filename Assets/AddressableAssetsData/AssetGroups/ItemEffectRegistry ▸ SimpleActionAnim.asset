@@ -16,7 +16,7 @@ MonoBehaviour:
   m_GUID: 17a17f1872e326d46af36a6ac7679a08
   m_SerializeEntries:
   - m_GUID: 32475f4cce586c242b8ae87ad8c490a6
-    m_Address: Assets/AssetRegistryTarget/ItemEffectRegistry/1_SimpleActionAnim/1_SimpleActionAnim.asset
+    m_Address: Assets/AssetRegistryTarget/ItemEffectRegistry/100_SimpleActionAnim/100_SimpleActionAnim.asset
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

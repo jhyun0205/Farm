@@ -17,6 +17,16 @@ namespace CoreEngine.TileSystem.Grid
 
         public bool IsEmpty => TileID == 0;
 
+        public void Set(in TileCreationInfo info, byte maskIndex = 0)
+        {
+            TileID = info.TileID;
+            ConnectGroupID = info.ConnectGroupID;
+            CategoryMask = info.CategoryMask;
+            CurrentDurability = Mathf.Max(1, info.MaxDurability);
+            RuleType = info.RuleType;
+            MaskIndex = maskIndex;
+        }
+
         public void Clear()
         {
             this = default;

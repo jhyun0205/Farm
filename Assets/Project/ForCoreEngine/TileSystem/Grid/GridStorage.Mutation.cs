@@ -7,18 +7,6 @@ namespace CoreEngine.TileSystem.Grid
 {
     public sealed partial class GridStorage : ITileGridMutator
     {
-        private static readonly Vector2Int[] ClockwiseNeighborOffsets =
-        {
-            new Vector2Int(0, 1),   // North     (1 << 0 = 1)
-            new Vector2Int(1, 1),   // NorthEast (1 << 1 = 2)
-            new Vector2Int(1, 0),   // East      (1 << 2 = 4)
-            new Vector2Int(1, -1),  // SouthEast (1 << 3 = 8)
-            new Vector2Int(0, -1),  // South     (1 << 4 = 16)
-            new Vector2Int(-1, -1), // SouthWest (1 << 5 = 32)
-            new Vector2Int(-1, 0),  // West      (1 << 6 = 64)
-            new Vector2Int(-1, 1)   // NorthWest (1 << 7 = 128)
-        };
-
         private readonly TileChangedEvent[] _changeBuffer = new TileChangedEvent[9];
 
         public bool PlaceTileWithRules(Vector2Int cellPos, ulong tileId)
@@ -49,12 +37,7 @@ namespace CoreEngine.TileSystem.Grid
             }
 
             // 2단계: 데이터 선반영
-            targetCell.TileID = info.TileID;
-            targetCell.ConnectGroupID = info.ConnectGroupID;
-            targetCell.CategoryMask = info.CategoryMask;
-            targetCell.CurrentDurability = Mathf.Max(1, info.MaxDurability);
-            targetCell.RuleType = info.RuleType;
-            targetCell.MaskIndex = 0;
+            targetCell.Set(in info, 0);
 
             // 3단계 & 4단계: 주변 3x3(1-Depth) 마스크 재산출 및 이벤트 발행
             Recalculate3x3AndPublish(cellPos, layerIndex, layerArray);
@@ -184,14 +167,14 @@ namespace CoreEngine.TileSystem.Grid
 
             byte rawMask = 0;
 
-            for (int i = 0; i < ClockwiseNeighborOffsets.Length; i++)
+            for (int i = 0; i < TileDirections.Clockwise8.Length; i++)
             {
                 if (centerCell.RuleType == BitmaskRuleType.Cardinal4 && (i & 1) != 0)
                 {
                     continue;
                 }
 
-                Vector2Int neighborPos = cellPos + ClockwiseNeighborOffsets[i];
+                Vector2Int neighborPos = cellPos + TileDirections.Clockwise8[i];
                 if (!TryGetFlatIndex(neighborPos, out int neighborFlatIndex))
                 {
                     continue;
@@ -220,6 +203,57 @@ namespace CoreEngine.TileSystem.Grid
             }
 
             return a.ConnectGroupID != 0 && a.ConnectGroupID == b.ConnectGroupID;
+        }
+
+        /// <summary>
+        /// 씬 초기 타일맵 스캔 및 세이브 데이터 로드 시 이벤트 발행 없이 셀 데이터를 직접 등록합니다.
+        /// </summary>
+        public bool SetInitialTile(Vector2Int cellPos, ulong tileId, byte maskIndex = 0)
+        {
+            if (tileId == 0 || !TryGetFlatIndex(cellPos, out int flatIndex)) return false;
+            if (!_dataProvider.TryGetTileCreationInfo(tileId, out TileCreationInfo info)) return false;
+            if (info.LayerIndex >= _layerCount) return false;
+
+            ref InternalTileCell cell = ref _layerCells[info.LayerIndex][flatIndex];
+            // InternalTileCell의 실제 할당 메서드/필드에 맞춰 값 세팅 (TileID, CategoryMask, MaxDurability 등)
+            cell.Set(in info, maskIndex);
+            return true;
+        }
+
+        /// <summary>
+        /// 초기 스캔/로드 완료 후 변경 이벤트를 발행하지 않고 지정 레이어의 오토타일 마스크만 메모리 상에서 동기화합니다.
+        /// </summary>
+        public void RecalculateLayerMasksSilent(byte layerIndex)
+        {
+            if (layerIndex >= _layerCount) return;
+
+            InternalTileCell[] layerArray = _layerCells[layerIndex];
+
+            for (int localY = 0; localY < _height; localY++)
+            {
+                int rowOffset = localY * _width;
+                int cellY = _origin.y + localY;
+
+                for (int localX = 0; localX < _width; localX++)
+                {
+                    ref InternalTileCell cell = ref layerArray[rowOffset + localX];
+                    if (cell.IsEmpty || cell.RuleType == BitmaskRuleType.None) continue;
+
+                    Vector2Int cellPos = new Vector2Int(_origin.x + localX, cellY);
+                    cell.MaskIndex = ComputeCellMaskIndex(cellPos, in cell, layerArray);
+                }
+            }
+        }
+
+        /// <summary>
+        /// 모든 레이어에 대해 이벤트 발행 없이 초기 마스크 인덱스를 일괄 동기화합니다.
+        /// </summary>
+        public void RecalculateAllMasksSilent()
+        {
+            for (byte layer = 0; layer < _layerCount; layer++)
+            {
+                RecalculateLayerMasksSilent(layer);
+            }
         }
     }
 }

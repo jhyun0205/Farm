@@ -1,0 +1,25 @@
+{
+  "superKeys": [
+    [
+      "tileId",
+      "maskIndex"
+    ],
+    [
+      "tileName",
+      "maskIndex"
+    ]
+  ],
+  "primaryKey": [
+    "tileId",
+    "maskIndex"
+  ],
+  "foreignKeys": {
+    "tileFK": {
+      "columns": [
+        "tileId",
+        "tileName"
+      ],
+      "targetTable": "TileMetaTable.csv"
+    }
+  }
+}

@@ -13,7 +13,487 @@ MonoBehaviour:
   m_Name: TileRuleSpriteTable
   m_EditorClassIdentifier: Assembly-CSharp::Farm.GameData.Tile.TileRuleSpriteTable
   _preloadCommands: []
-  _table: []
+  _table:
+  - _hash: 607798686120097747
+    _primarykey: "1\x1F0"
+    tileId: 1
+    tileName: "\uC77C\uBC18\uB545"
+    maskIndex: 0
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "1\x1F\uC77C\uBC18\uB545"
+      _hash: 1857051284255711274
+  - _hash: 14262588267493592401
+    _primarykey: "2\x1F0"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 0
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 15548429254659246296
+    _primarykey: "2\x1F1"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 1
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 1065196986807048423
+    _primarykey: "2\x1F2"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 2
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 1917094915293518790
+    _primarykey: "2\x1F3"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 3
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 13871585607679656745
+    _primarykey: "2\x1F4"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 4
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 2387715334817167733
+    _primarykey: "2\x1F5"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 5
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 11879005696871609560
+    _primarykey: "2\x1F6"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 6
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 16647846476354355074
+    _primarykey: "2\x1F7"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 7
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 16863089046755950596
+    _primarykey: "2\x1F8"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 8
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 12325145388788600489
+    _primarykey: "2\x1F9"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 9
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 11558344422572588831
+    _primarykey: "2\x1F10"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 10
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 6178256017797098050
+    _primarykey: "2\x1F11"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 11
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 10759319166135805024
+    _primarykey: "2\x1F12"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 12
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 13551809671483035205
+    _primarykey: "2\x1F13"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 13
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 5129897505535758903
+    _primarykey: "2\x1F14"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 14
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 13378250927997634829
+    _primarykey: "2\x1F15"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 15
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 1719134426034029563
+    _primarykey: "2\x1F16"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 16
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 3474064568146652868
+    _primarykey: "2\x1F17"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 17
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 13320946996601618708
+    _primarykey: "2\x1F18"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 18
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 858160006449315280
+    _primarykey: "2\x1F19"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 19
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 4310014339507903684
+    _primarykey: "2\x1F20"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 20
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 16387285670211006656
+    _primarykey: "2\x1F21"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 21
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 3851659985658551658
+    _primarykey: "2\x1F22"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 22
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 16783579337417794457
+    _primarykey: "2\x1F23"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 23
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 953367739797307800
+    _primarykey: "2\x1F24"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 24
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 14965367315708947683
+    _primarykey: "2\x1F25"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 25
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 8734536327820090491
+    _primarykey: "2\x1F26"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 26
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 17049294198916571633
+    _primarykey: "2\x1F27"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 27
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 8507258710503553448
+    _primarykey: "2\x1F28"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 28
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 5067717309576086401
+    _primarykey: "2\x1F29"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 29
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 8741552757927761290
+    _primarykey: "2\x1F30"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 30
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 6873613381641501401
+    _primarykey: "2\x1F31"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 31
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 17347568842231817345
+    _primarykey: "2\x1F32"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 32
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 2881591417240194677
+    _primarykey: "2\x1F33"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 33
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 13484665627584059952
+    _primarykey: "2\x1F34"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 34
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 6819808525699177224
+    _primarykey: "2\x1F35"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 35
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 5988508250539305067
+    _primarykey: "2\x1F36"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 36
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 13674677938461331598
+    _primarykey: "2\x1F37"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 37
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 12590459251004702905
+    _primarykey: "2\x1F38"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 38
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 8304488227080714690
+    _primarykey: "2\x1F39"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 39
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 11801955582394985361
+    _primarykey: "2\x1F40"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 40
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 7111586828746784191
+    _primarykey: "2\x1F41"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 41
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 10970312668980037823
+    _primarykey: "2\x1F42"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 42
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 11776499936181676589
+    _primarykey: "2\x1F43"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 43
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 17650819819437029699
+    _primarykey: "2\x1F44"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 44
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 17939183175595791290
+    _primarykey: "2\x1F45"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 45
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
+  - _hash: 589454814983782427
+    _primarykey: "2\x1F46"
+    tileId: 2
+    tileName: "\uACBD\uC791\uB41C \uB545"
+    maskIndex: 46
+    spriteAssetId:
+      _id: 0
+    tileFK:
+      _key: "2\x1F\uACBD\uC791\uB41C \uB545"
+      _hash: 12047767326336338682
   references:
     version: 2
     RefIds: []

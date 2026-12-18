@@ -13,7 +13,25 @@ MonoBehaviour:
   m_Name: TileMetaTable
   m_EditorClassIdentifier: Assembly-CSharp::Farm.GameData.Tile.TileMetaTable
   _preloadCommands: []
-  _table: []
+  _table:
+  - _hash: 1857051284255711274
+    _primarykey: "1\x1F\uC77C\uBC18\uB545"
+    id: 1
+    name: "\uC77C\uBC18\uB545"
+    layerIndex: 0
+    categoryMask: 1
+    connectGroupId: 0
+    ruleType: 0
+    maxDurability: 1
+  - _hash: 12047767326336338682
+    _primarykey: "2\x1F\uACBD\uC791\uB41C \uB545"
+    id: 2
+    name: "\uACBD\uC791\uB41C \uB545"
+    layerIndex: 1
+    categoryMask: 6
+    connectGroupId: 10
+    ruleType: 2
+    maxDurability: 1
   references:
     version: 2
     RefIds: []

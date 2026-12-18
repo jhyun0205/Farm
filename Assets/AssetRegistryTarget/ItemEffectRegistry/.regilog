@@ -1,6 +1,6 @@
 {
     "registrySoGuid": "9b222e25bca13ca4cb927cd7a7790b90",
-    "currentRevision": 5,
+    "currentRevision": 6,
     "assets": [
         {
             "guid": "22a9c463731ede346a8ef8737b91a43e",
@@ -42,6 +42,11 @@
                     "rev": 4,
                     "id": 1,
                     "date": "2026-12-16T09:26:34Z"
+                },
+                {
+                    "rev": 6,
+                    "id": 100,
+                    "date": "2026-12-17T14:59:41Z"
                 }
             ]
         },

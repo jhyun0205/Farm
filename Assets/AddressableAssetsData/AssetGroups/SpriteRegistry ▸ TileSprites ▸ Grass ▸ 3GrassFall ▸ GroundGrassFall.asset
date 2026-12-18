@@ -15,7 +15,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
   m_GroupName: "SpriteRegistry \u25B8 TileSprites \u25B8 Grass \u25B8 3GrassFall
     \u25B8 GroundGrassFall"
-  m_GUID: d8faa8a2e7cf7854fbb107d4656e2146
+  m_GUID: 6acec9fbb62580c41b017a49fa34aa3d
   m_SerializeEntries:
   - m_GUID: 1728bc71c02d1af41bee240c77f10d25
     m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/20000_Grass/40000_3GrassFall/40000_GroundGrassFall/40004_GroundGrassFall04.asset

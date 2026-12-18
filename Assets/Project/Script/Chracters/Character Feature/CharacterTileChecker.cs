@@ -12,6 +12,8 @@ using CoreEngine.TileSystem.UI;
 using Farm.Systems.TileContent;
 using Farm.Character.Move;
 using Farm.GameData.Tile;
+using CoreEngine.Facades;
+using CoreEngine.CameraSystem;
 
 namespace Farm.Character
 {
@@ -22,13 +24,24 @@ namespace Farm.Character
     public class CharacterTileChecker : BaseActorFeature, ITick, IPlayerActor, ISpawnable
     {
         [Header("Tile System Dependencies")]
-        [SerializeField] private TileCheckerViewBase _cursorView; // 타일을 표시할 view (tileMarker 대체)
+        [SerializeField] public TileCheckerViewBase _cursorView; // 타일을 표시할 view (tileMarker 대체)
         [SerializeField] private InventoryRangeBinder _rangeBinder = new();
 
         private ITileGridQuery _gridQuery;
         private ITileGridMutator _gridMutator;
         private CellChangeDetector _cellDetector;
         private CharacterMoveFeature _moveFeature;
+
+        private Camera _mainCamera;
+        private Camera mainCamera
+        {
+            get
+            {
+                if (_mainCamera != null) return _mainCamera;
+                _mainCamera = CoreFacade.GetManager<CameraManager>().GetComponentInChildren<Camera>();
+                return _mainCamera;
+            }
+        }
 
         // 현재 사용 중인 타일맵 (targetTilemap 대체: 런타임에 동적 주입됨)
         private Vector3 tileMarkerPos; // 타일마커의 현재 위치
@@ -93,13 +106,13 @@ namespace Farm.Character
         {
             targetCell = Vector2Int.zero;
 
-            if (_gridQuery == null || Mouse.current == null || Camera.main == null)
+            if (_gridQuery == null || Mouse.current == null || mainCamera == null)
             {
                 return false;
             }
 
             Vector2 screenPos = Mouse.current.position.ReadValue();
-            Vector3 mouseWorldPos = Camera.main.ScreenToWorldPoint(screenPos);
+            Vector3 mouseWorldPos = mainCamera.ScreenToWorldPoint(screenPos);
             Vector2Int cellPos = _gridQuery.WorldToCell(mouseWorldPos);
 
             if (requireInRange && !_gridQuery.IsWithinSquareRange(CurrentCell, cellPos, _rangeBinder.CurrentRange))
@@ -155,14 +168,14 @@ namespace Farm.Character
             // TODO 캐릭터 정면 +0.5 만큼 위치 이동
             curPos.z = 0f;
 
-            if (_gridQuery == null || _cursorView == null || _cellDetector == null || Mouse.current == null || Camera.main == null)
+            if (_gridQuery == null || _cursorView == null || _cellDetector == null || Mouse.current == null || mainCamera == null)
             {
                 //LogHelper.LogWarning("targetTilemap 동적 관리 필요");
                 return;
             }
 
             Vector2 screenPos = Mouse.current.position.ReadValue();
-            Vector3 mouseWorldPos = Camera.main.ScreenToWorldPoint(screenPos);
+            Vector3 mouseWorldPos = mainCamera.ScreenToWorldPoint(screenPos);
 
             // 월드 좌표를 타일맵의 '셀(칸) 좌표'로 변환
             if (_cellDetector.TryDetectCellChange(mouseWorldPos, CurrentCell, out Vector2Int cellPosition))

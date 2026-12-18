@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Farm.GameData.Item.ItemEffectRegistry
   _baseDirectory: Assets/AssetRegistryTarget/ItemEffectRegistry
   _entries:
-  - Id: 1
-    PathDetail: 1_SimpleActionAnim/1_SimpleActionAnim.asset
+  - Id: 100
+    PathDetail: 100_SimpleActionAnim/100_SimpleActionAnim.asset
   - Id: 1000
     PathDetail: 1000_OnAnimEvent/1000_OnHoeUsed.asset

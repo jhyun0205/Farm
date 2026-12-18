@@ -1,6 +1,7 @@
-using System;
 using CoreEngine.GameData;
 using CoreEngine.TileSystem.Contracts;
+using Farm.Systems.TileContent;
+using System;
 using UnityEngine;
 
 namespace Farm.GameData.Tile
@@ -12,7 +13,7 @@ namespace Farm.GameData.Tile
 
         [TableColumn, SerializeField] protected int id;
         [TableColumn, SerializeField] protected string name;
-        [TableColumn, SerializeField] protected byte layerIndex;
+        [TableColumn, SerializeField] protected TileLayer layerIndex;
         [TableColumn, SerializeField] protected int categoryMask;
         [TableColumn, SerializeField] protected ulong connectGroupId;
         [TableColumn, SerializeField] protected BitmaskRuleType ruleType;
@@ -22,7 +23,7 @@ namespace Farm.GameData.Tile
 
         public int Id => id;
         public string Name => name;
-        public byte LayerIndex => layerIndex;
+        public TileLayer LayerIndex => layerIndex;
         public int CategoryMask => categoryMask;
         public ulong ConnectGroupId => connectGroupId;
         public BitmaskRuleType RuleType => ruleType;
@@ -31,7 +32,7 @@ namespace Farm.GameData.Tile
         public TileCreationInfo ToCreationInfo() =>
             new TileCreationInfo(
                 HashedPK,
-                layerIndex,
+                (byte)layerIndex,
                 categoryMask,
                 connectGroupId,
                 ruleType,

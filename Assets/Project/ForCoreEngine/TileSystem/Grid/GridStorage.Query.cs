@@ -106,7 +106,8 @@ namespace CoreEngine.TileSystem.Grid
         {
             int localX = cellPos.x - _origin.x;
             int localY = cellPos.y - _origin.y;
-            return (uint)localX < (uint)_width && (uint)localY < (uint)_height;
+            return (uint)localX < (uint)_width 
+                && (uint)localY < (uint)_height;
         }
 
         public bool IsValidLayer(byte layerIndex) => layerIndex < _layerCount;
