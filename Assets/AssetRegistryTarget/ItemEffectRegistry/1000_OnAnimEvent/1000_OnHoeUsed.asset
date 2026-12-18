@@ -12,3 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d4320c66242336248919a087928159f7, type: 3}
   m_Name: 1000_OnHoeUsed
   m_EditorClassIdentifier: Assembly-CSharp::Farm.GameData.Item.Hoe.OnHoeUsed
+  _baseLayer: 0
+  _targetLayer: 1
+  _requiredBaseCategory: 1
+  _occupancyCheckMode: 0

@@ -1,6 +1,6 @@
 {
     "registrySoGuid": "af2b4f0d87f8a9e49841f626ac0b28b6",
-    "currentRevision": 5,
+    "currentRevision": 7,
     "assets": [
         {
             "guid": "0050dde7ac7524d4eaeb1cc0c7882a5d",
@@ -10,6 +10,22 @@
                     "rev": 2,
                     "id": 11002,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "00e6c5cb9d856fa48a5cd3b15542b274",
+            "lastKnownName": "Region_02_38.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100138,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100238,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -294,6 +310,22 @@
             ]
         },
         {
+            "guid": "0b3ba4657a50e0b49a86c67cc11f428f",
+            "lastKnownName": "Region_02_06.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100106,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100206,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "0bad55161c6b55e49a21750d74861a08",
             "lastKnownName": "Crops_47.asset",
             "history": [
@@ -380,6 +412,22 @@
             ]
         },
         {
+            "guid": "0d419eee70598834eb8cf2932b8c0c82",
+            "lastKnownName": "Region_02_18.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100118,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100218,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "0e4de21efab1e1840a4f905323acdfaf",
             "lastKnownName": "Crops_58.asset",
             "history": [
@@ -412,6 +460,38 @@
             ]
         },
         {
+            "guid": "0fa417ecc99426b4ebe33efba64e810a",
+            "lastKnownName": "Region_02_43.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100143,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100243,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
+            "guid": "10048d49a80705c4c81d9477b706ca48",
+            "lastKnownName": "Region_02_25.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100125,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100225,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "10361b89c43dea14eac29060b88b82ea",
             "lastKnownName": "Region_00_43.png",
             "history": [
@@ -434,6 +514,22 @@
             ]
         },
         {
+            "guid": "11bac460f25a04741bf7fafd371a37e8",
+            "lastKnownName": "Region_02_16.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100116,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100216,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "137d7a058f908b54591545562bdf9574",
             "lastKnownName": "Crops_18.asset",
             "history": [
@@ -446,6 +542,33 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "13cd544a2af65b045b10e35770dba897",
+            "lastKnownName": "Region_02_35.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100135,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100235,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
+            "guid": "140058ed1f539fc47bee70a90e59a4cb",
+            "lastKnownName": "Region_01_26.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100126,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -466,6 +589,17 @@
             ]
         },
         {
+            "guid": "145b240ed53b3f944956b8e96458de55",
+            "lastKnownName": "Region_01_21.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100121,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "1562e3e50e3f8cb4590e1f86412ae85e",
             "lastKnownName": "Crops_195.asset",
             "history": [
@@ -478,6 +612,33 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "15a1a097b1b2ce44d9a4f05bc1397bae",
+            "lastKnownName": "Region_01_05.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100105,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
+            "guid": "170d8f66d77d79a479634f5241f1e573",
+            "lastKnownName": "Region_02_36.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100136,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100236,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -505,6 +666,28 @@
                     "rev": 4,
                     "id": 40004,
                     "date": "2026-11-10T07:57:11Z"
+                }
+            ]
+        },
+        {
+            "guid": "181051d43344e044bb4d4069d9532a09",
+            "lastKnownName": "Region_01_32.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100132,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
+            "guid": "1930023b63c2ae947b03f925b9517b01",
+            "lastKnownName": "Region_01_23.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100123,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -548,6 +731,22 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "1a108572adbae1f4fbfdd8319d938e53",
+            "lastKnownName": "Region_02_11.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100111,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100211,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -895,6 +1094,17 @@
             ]
         },
         {
+            "guid": "25c499aa30573ad44886986db0328692",
+            "lastKnownName": "Region_01_44.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100144,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "26204661f769e0a49bd19e72e816327f",
             "lastKnownName": "Crops_278.asset",
             "history": [
@@ -918,6 +1128,22 @@
                     "rev": 4,
                     "id": 40002,
                     "date": "2026-11-10T07:57:11Z"
+                }
+            ]
+        },
+        {
+            "guid": "277f6f0280a516641a12331a7882d0b2",
+            "lastKnownName": "Region_02_10.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100110,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100210,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -997,6 +1223,17 @@
             ]
         },
         {
+            "guid": "2b0b4752149c8ef4e87378cbaed0b619",
+            "lastKnownName": "Region_01_03.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100103,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "2b1d012edc917d44881e0f15d02a39b3",
             "lastKnownName": "Region_00_01.png",
             "history": [
@@ -1031,6 +1268,17 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "2da8175cebd4ae24e8c96c659639e323",
+            "lastKnownName": "Region_01_13.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100113,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -1345,6 +1593,22 @@
             ]
         },
         {
+            "guid": "37359015b259a2948a90f1b5c421f48c",
+            "lastKnownName": "Region_02_41.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100141,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100241,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "373fb635780de884fa7833518f35f184",
             "lastKnownName": "Shovel!.asset",
             "history": [
@@ -1352,6 +1616,17 @@
                     "rev": 1,
                     "id": 10017,
                     "date": "2026-11-03T14:49:29Z"
+                }
+            ]
+        },
+        {
+            "guid": "3851e6cdb581c5743961a739979a4d98",
+            "lastKnownName": "Region_01_16.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100116,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -1383,6 +1658,22 @@
             ]
         },
         {
+            "guid": "3932d5d55b24d004fad3dcf1acd25288",
+            "lastKnownName": "Region_02_14.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100114,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100214,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "39d1c7130ecee2845b94baf853ab4a91",
             "lastKnownName": "Region_00_21.png",
             "history": [
@@ -1390,6 +1681,33 @@
                     "rev": 5,
                     "id": 100021,
                     "date": "2026-12-17T16:27:20Z"
+                }
+            ]
+        },
+        {
+            "guid": "3b0533d6223a9604ba1e3f6f6f601bb4",
+            "lastKnownName": "Region_01_38.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100138,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
+            "guid": "3b11214a868f7d044ab38b8325258ce1",
+            "lastKnownName": "Region_02_03.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100103,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100203,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -1421,6 +1739,22 @@
             ]
         },
         {
+            "guid": "3be710c95a0ba93469d172da1f0dff2d",
+            "lastKnownName": "Region_02_30.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100130,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100230,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "3d4939c2b6b6fb746a1a73d84fe8ced4",
             "lastKnownName": "Crops_28.asset",
             "history": [
@@ -1433,6 +1767,28 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "3db5c5bb42ba8b5489e6208226c69965",
+            "lastKnownName": "Region_01_29.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100129,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
+            "guid": "3eb2d48063cbb1d479b415cdb8a14d1d",
+            "lastKnownName": "Region_01_28.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100128,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -1694,6 +2050,22 @@
             ]
         },
         {
+            "guid": "4464cc0e918e73046a587a053890a762",
+            "lastKnownName": "Region_02_12.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100112,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100212,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "447ce5f66c1a07c43b83b48a0f505a76",
             "lastKnownName": "Crops_110.asset",
             "history": [
@@ -1796,6 +2168,22 @@
             ]
         },
         {
+            "guid": "4b0b8c4c3fdff1e40a07c2e67446d32d",
+            "lastKnownName": "Region_02_37.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100137,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100237,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "4b81b1f1893efcf42b37342aa9a5ba4a",
             "lastKnownName": "Crops_197.asset",
             "history": [
@@ -1840,6 +2228,22 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "4d24b1fbfd13bf242a8c9333a71d9871",
+            "lastKnownName": "Region_02_39.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100139,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100239,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -1919,6 +2323,22 @@
             ]
         },
         {
+            "guid": "514402300c708884096bb9d39e22a623",
+            "lastKnownName": "Region_02_21.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100121,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100221,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "51da851ba1acb64478e81e9db39094d3",
             "lastKnownName": "Crops_297.asset",
             "history": [
@@ -1942,6 +2362,38 @@
                     "rev": 5,
                     "id": 100034,
                     "date": "2026-12-17T16:27:20Z"
+                }
+            ]
+        },
+        {
+            "guid": "52b5885dbd3dcb9428bbeca72ce353d0",
+            "lastKnownName": "Region_02_42.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100142,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100242,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
+            "guid": "53909e3272cb163408b9fe0bc934b536",
+            "lastKnownName": "Region_02_24.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100124,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100224,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -1994,6 +2446,33 @@
             ]
         },
         {
+            "guid": "54cd2243eed07b14181e9684075cd951",
+            "lastKnownName": "Region_01_08.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100108,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
+            "guid": "566d6248c75d88c40a88103b7723acec",
+            "lastKnownName": "Region_02_44.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100144,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100244,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "56ec2976ef575d54ea4bec3acc63dd93",
             "lastKnownName": "Crops_191.asset",
             "history": [
@@ -2022,6 +2501,22 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "57d26579fa0c25646934f8350583b0db",
+            "lastKnownName": "Region_02_31.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100131,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100231,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -2069,6 +2564,17 @@
             ]
         },
         {
+            "guid": "5ac7614a93546ef4d9b158371bf37cb5",
+            "lastKnownName": "Region_01_39.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100139,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "5b1dde8c0eed0e34c8a1786d5b01be61",
             "lastKnownName": "Crops_57.asset",
             "history": [
@@ -2097,6 +2603,17 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "5d54c7b1cc816e74caea6ba456c953a0",
+            "lastKnownName": "Region_01_00.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100100,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -2231,6 +2748,22 @@
                     "rev": 5,
                     "id": 100008,
                     "date": "2026-12-17T16:27:20Z"
+                }
+            ]
+        },
+        {
+            "guid": "5f53406f6e6e99643858d6e7af3513b6",
+            "lastKnownName": "Region_02_08.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100108,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100208,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -2375,6 +2908,17 @@
             ]
         },
         {
+            "guid": "65fd391cad27eb6419bb61e59c53196f",
+            "lastKnownName": "Region_01_25.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100125,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "6673ba5856b46fe46886bd01f4e6caae",
             "lastKnownName": "Crops_20.asset",
             "history": [
@@ -2419,6 +2963,17 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "6761800ae3a3dec4596b2f9a819e2347",
+            "lastKnownName": "Region_01_45.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100145,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -2558,6 +3113,22 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "6a443bf99e4a5da4e87f18ee91734fe2",
+            "lastKnownName": "Region_02_40.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100140,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100240,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -2702,6 +3273,22 @@
             ]
         },
         {
+            "guid": "70ac4a8c41a000544893aae6ed92b47c",
+            "lastKnownName": "Region_02_45.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100145,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100245,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "71458babe0d9cee469b1cb3754810e68",
             "lastKnownName": "Crops_21.asset",
             "history": [
@@ -2841,6 +3428,17 @@
             ]
         },
         {
+            "guid": "76471200807e8e844a78ac99ed41e4aa",
+            "lastKnownName": "Region_01_20.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100120,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "7738d73d5fe323340b9ee76b0cff1141",
             "lastKnownName": "Crops_272.asset",
             "history": [
@@ -2900,6 +3498,22 @@
             ]
         },
         {
+            "guid": "7a086c8175a8a144bb01a954f5f31484",
+            "lastKnownName": "Region_02_07.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100107,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100207,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "7a39108380dea264698913b292da5925",
             "lastKnownName": "Crops_290.asset",
             "history": [
@@ -2928,6 +3542,22 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "7a9167d00ebcaf147965bd971dcd8a75",
+            "lastKnownName": "Region_02_04.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100104,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100204,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -3072,6 +3702,22 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "81da1a92057b46640a382840a6e5d17e",
+            "lastKnownName": "Region_02_19.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100119,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100219,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -3404,6 +4050,17 @@
             ]
         },
         {
+            "guid": "90aeab45fc027944ebcba5bc680e5b02",
+            "lastKnownName": "Region_01_01.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100101,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "911dc461c6cd6634fbdbe12a8a111155",
             "lastKnownName": "Crops_42.asset",
             "history": [
@@ -3416,6 +4073,17 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "916523358d319ab43b22bc28dbd1fe00",
+            "lastKnownName": "Region_01_31.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100131,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -3506,6 +4174,22 @@
             ]
         },
         {
+            "guid": "94df747855010f84eb9eada8613e8e7e",
+            "lastKnownName": "Region_02_13.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100113,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100213,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "9506c10cf78bc7b42b386278ae9a43fd",
             "lastKnownName": "Crops_83.asset",
             "history": [
@@ -3577,6 +4261,17 @@
                     "rev": 2,
                     "id": 11004,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "975be6d1cf67f6548955f1d86544a7b7",
+            "lastKnownName": "Region_01_22.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100122,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -3709,6 +4404,17 @@
             ]
         },
         {
+            "guid": "9bced555b43686e469465d6c8928295a",
+            "lastKnownName": "Region_01_06.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100106,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "9d40a8259609ffc4bbf425aed5f18897",
             "lastKnownName": "Crops_98.asset",
             "history": [
@@ -3725,6 +4431,17 @@
             ]
         },
         {
+            "guid": "9d57ee387b07d2644b98f14352744ab0",
+            "lastKnownName": "Region_01_35.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100135,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "9d67517af7e030a4a9613e6b1795a901",
             "lastKnownName": "Crops_294.asset",
             "history": [
@@ -3737,6 +4454,22 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "9de62d976259f374a9b8fb859fee9e7a",
+            "lastKnownName": "Region_02_20.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100120,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100220,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -3764,6 +4497,22 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "9f0332804423ca146a8c0cb7dbf05d58",
+            "lastKnownName": "Region_02_22.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100122,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100222,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -3796,6 +4545,17 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "a0f83a453f3fd9e46b71f396f0d38619",
+            "lastKnownName": "Region_01_46.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100146,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -3875,6 +4635,28 @@
             ]
         },
         {
+            "guid": "a34a28104a48b6c4b874cc70e0948c27",
+            "lastKnownName": "Region_01_37.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100137,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
+            "guid": "a372a3d3a50623742a19066e62f63463",
+            "lastKnownName": "Region_01_41.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100141,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "a3ad1af846711fe458f8410f8f023509",
             "lastKnownName": "Crops_145.asset",
             "history": [
@@ -3930,6 +4712,22 @@
                     "rev": 5,
                     "id": 100038,
                     "date": "2026-12-17T16:27:20Z"
+                }
+            ]
+        },
+        {
+            "guid": "a6495769f8bcb2a4088683e00cda9df5",
+            "lastKnownName": "Region_02_29.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100129,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100229,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -4031,6 +4829,17 @@
             ]
         },
         {
+            "guid": "aab3e094f26892f4fb672fdcc55afd8b",
+            "lastKnownName": "Region_01_27.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100127,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "ab2f4293ad3a76c4099ccb8210cf2785",
             "lastKnownName": "Crops_100.asset",
             "history": [
@@ -4127,6 +4936,17 @@
             ]
         },
         {
+            "guid": "acd3ab8ac8a50344c9aea46782adb6df",
+            "lastKnownName": "Region_01_11.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100111,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "ad398e02550adaf41b99784f8451c949",
             "lastKnownName": "Crops_77.asset",
             "history": [
@@ -4187,6 +5007,22 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "af8c5247c1c7bbf4f9a8b183e8715b8f",
+            "lastKnownName": "Region_02_27.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100127,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100227,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -4266,6 +5102,17 @@
             ]
         },
         {
+            "guid": "b0a663eb8ba5beb43bda29239f74e9fe",
+            "lastKnownName": "Region_01_15.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100115,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "b105d0904f30ebf42b1c000679617179",
             "lastKnownName": "Region_00_28.png",
             "history": [
@@ -4289,6 +5136,22 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "b181dfaa7333aa94b9e79258b3777a48",
+            "lastKnownName": "Region_02_33.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100133,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100233,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -4338,6 +5201,17 @@
                     "rev": 5,
                     "id": 100011,
                     "date": "2026-12-17T16:27:20Z"
+                }
+            ]
+        },
+        {
+            "guid": "b38d85d93f373844287d8b09e107425f",
+            "lastKnownName": "Region_01_07.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100107,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -4497,6 +5371,17 @@
             ]
         },
         {
+            "guid": "ba3da387809efcf458412fbdc27d0418",
+            "lastKnownName": "Region_01_17.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100117,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "bbf75651cc0cb444b8907b261a053798",
             "lastKnownName": "Crops_242.asset",
             "history": [
@@ -4536,6 +5421,17 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "bc6efd0a8b3db8c4f874e8df78ca4351",
+            "lastKnownName": "Region_01_19.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100119,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -4585,6 +5481,33 @@
                     "rev": 5,
                     "id": 100007,
                     "date": "2026-12-17T16:27:20Z"
+                }
+            ]
+        },
+        {
+            "guid": "bfcac795be20fe345b9e26080b4ffabb",
+            "lastKnownName": "Region_02_23.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100123,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100223,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
+            "guid": "c02808240ac05604a8e32d3917223401",
+            "lastKnownName": "Region_01_14.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100114,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -4803,6 +5726,22 @@
             ]
         },
         {
+            "guid": "c736de23622ffbf43962ee927cf21f3e",
+            "lastKnownName": "Region_02_46.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100146,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100246,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "c84c562dd230a1b4d8c4ce28eb2ef0eb",
             "lastKnownName": "Crops_189.asset",
             "history": [
@@ -4980,6 +5919,17 @@
             ]
         },
         {
+            "guid": "cc50bbd072133ab4a9a7c0d5cb92bed4",
+            "lastKnownName": "Region_01_02.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100102,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "cc84ba8ae65091d45a6210a30391835c",
             "lastKnownName": "Pick.asset",
             "history": [
@@ -5055,6 +6005,33 @@
             ]
         },
         {
+            "guid": "d141cb5af39738e4ea6182760dca9ed6",
+            "lastKnownName": "Region_02_05.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100105,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100205,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
+            "guid": "d2264298b81b44844930947cda690b3c",
+            "lastKnownName": "Region_01_42.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100142,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "d26730c5cb791e9468e24e36a50334b4",
             "lastKnownName": "Crops_239.asset",
             "history": [
@@ -5121,6 +6098,17 @@
                     "rev": 5,
                     "id": 100017,
                     "date": "2026-12-17T16:27:20Z"
+                }
+            ]
+        },
+        {
+            "guid": "d496e783ab025cc4ca46f095c7accf90",
+            "lastKnownName": "Region_01_33.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100133,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -5200,6 +6188,17 @@
             ]
         },
         {
+            "guid": "d8521211a1c99024c8bf76a5667aef49",
+            "lastKnownName": "Region_01_12.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100112,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "d893451f0f5917748a8285fcdf994dd9",
             "lastKnownName": "Crops_75.asset",
             "history": [
@@ -5228,6 +6227,49 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "d92bdc6453914cf468542f5bcb350416",
+            "lastKnownName": "Region_02_17.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100117,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100217,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
+            "guid": "d991eccd62aa8264d9f3e24ea286e2df",
+            "lastKnownName": "Region_02_02.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100102,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100202,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
+            "guid": "d9ec14e260531ed41b2100c86b4a58c1",
+            "lastKnownName": "Region_01_09.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100109,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -5323,6 +6365,22 @@
             ]
         },
         {
+            "guid": "df6e47346aeb3a140ba3ea28134f346f",
+            "lastKnownName": "Region_02_28.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100128,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100228,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "df7596f2ff3d5384fb942cb84ff23492",
             "lastKnownName": "Crops_159.asset",
             "history": [
@@ -5398,6 +6456,17 @@
             ]
         },
         {
+            "guid": "e011e590581c43647973687d88068b06",
+            "lastKnownName": "Region_01_24.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100124,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "e01da5b3675e77a4abc0a97038c09b39",
             "lastKnownName": "Crops_200.asset",
             "history": [
@@ -5468,6 +6537,22 @@
             ]
         },
         {
+            "guid": "e119962a95261bd4298636470e42cc6f",
+            "lastKnownName": "Region_02_32.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100132,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100232,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "e1218f15ed21bc54d8a0db64e32f4f5e",
             "lastKnownName": "Crops_312.asset",
             "history": [
@@ -5500,6 +6585,17 @@
             ]
         },
         {
+            "guid": "e1cb894c8e2b70441a67de9f3772e43d",
+            "lastKnownName": "Region_01_04.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100104,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "e1ec3ab9b5b6fd54fbef5f731cc97276",
             "lastKnownName": "Crops_288.asset",
             "history": [
@@ -5528,6 +6624,22 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "e333addcc9b96434d89a0755a173c0d4",
+            "lastKnownName": "Region_02_34.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100134,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100234,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -5768,6 +6880,22 @@
             ]
         },
         {
+            "guid": "ec7c0516778e1c949bbc3211cad61aca",
+            "lastKnownName": "Region_02_09.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100109,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100209,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "ed0efd579ccff6242a35a0ee4e7e399d",
             "lastKnownName": "Crops_215.asset",
             "history": [
@@ -5780,6 +6908,17 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "ed9a2ac9cde152b42977e2d537754fb6",
+            "lastKnownName": "Region_01_18.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100118,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -5828,6 +6967,22 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "ef654d5edc7768d45ba96ddcc9fbbdc7",
+            "lastKnownName": "Region_02_01.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100101,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100201,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -6004,6 +7159,17 @@
             ]
         },
         {
+            "guid": "f4b876defdf850048902d55375362284",
+            "lastKnownName": "Region_01_43.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100143,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "f4c17545ecd17bf459fb7ebaac9cb755",
             "lastKnownName": "GroundGrassWinter04.asset",
             "history": [
@@ -6011,6 +7177,17 @@
                     "rev": 4,
                     "id": 50004,
                     "date": "2026-11-10T07:57:11Z"
+                }
+            ]
+        },
+        {
+            "guid": "f712ec168b3e67143896a9bd16e69ce8",
+            "lastKnownName": "Region_01_40.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100140,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -6031,6 +7208,22 @@
             ]
         },
         {
+            "guid": "f7a058e793d6dd84ebf6352118eee36a",
+            "lastKnownName": "Region_02_00.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100100,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100200,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "f7c5b642fca093d4483ec0ba9015fa73",
             "lastKnownName": "Crops_275.asset",
             "history": [
@@ -6043,6 +7236,17 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "f91b62ac96ba55e4482a30a6a76bdac9",
+            "lastKnownName": "Region_01_36.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100136,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -6063,6 +7267,17 @@
             ]
         },
         {
+            "guid": "f975b6c1ef07f3443912c0991beb88c6",
+            "lastKnownName": "Region_01_30.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100130,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "faf36bcff165a5242b12f83d495965d8",
             "lastKnownName": "Crops_204.asset",
             "history": [
@@ -6075,6 +7290,17 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "fb75ba2c296d158459a2b6fc904ba5da",
+            "lastKnownName": "Region_01_34.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100134,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -6122,6 +7348,22 @@
             ]
         },
         {
+            "guid": "fc0bfb0a27a77df4681c76de45aaf762",
+            "lastKnownName": "Region_02_26.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100126,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100226,
+                    "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
             "guid": "fd597da241309a14bbcf78e2df881551",
             "lastKnownName": "Crops_295.asset",
             "history": [
@@ -6150,6 +7392,22 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "fd98bd31ed94dc64e8ef8c8261ccc002",
+            "lastKnownName": "Region_02_15.png",
+            "history": [
+                {
+                    "rev": 6,
+                    "id": 100115,
+                    "date": "2026-12-18T17:05:24Z"
+                },
+                {
+                    "rev": 7,
+                    "id": 100215,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         },
@@ -6198,6 +7456,17 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "ff798578b352c78468c9801add8d1f52",
+            "lastKnownName": "Region_01_10.png",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 100110,
+                    "date": "2026-12-18T17:33:08Z"
                 }
             ]
         }

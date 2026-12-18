@@ -8,5 +8,7 @@ namespace Farm.GameData.Tile
         public const ulong _1_일반땅 = 1857051284255711274UL;
         /// <summary> Key: "2경작된 땅" </summary>
         public const ulong _2_경작된_땅 = 12047767326336338682UL;
+        /// <summary> Key: "3젖은 땅" </summary>
+        public const ulong _3_젖은_땅 = 7521101631617852973UL;
     }
 }

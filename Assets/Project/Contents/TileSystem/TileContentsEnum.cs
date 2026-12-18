@@ -8,8 +8,9 @@ namespace Farm.GameData.Tile
     public enum TileLayer : byte
     {
         Ground = 0, // 바닥 (흙, 잔디, 돌길 등)
-        Plowed = 1, // 경작지 (마른 밭, 젖은 밭)
-        Object = 2, // 상단 점유물 (작물, 바위, 나무 등)
+        Soil = 1, // 경작지 (마른 밭)
+        WetSoil = 2, // 젖은 경작지
+        Object = 3, // 상단 점유물 (작물, 바위, 나무 등)
     }
 
     /// <summary>

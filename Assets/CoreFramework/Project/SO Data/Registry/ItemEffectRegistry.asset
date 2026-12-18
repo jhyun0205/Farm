@@ -18,3 +18,5 @@ MonoBehaviour:
     PathDetail: 100_SimpleActionAnim/100_SimpleActionAnim.asset
   - Id: 1000
     PathDetail: 1000_OnAnimEvent/1000_OnHoeUsed.asset
+  - Id: 1001
+    PathDetail: 1000_OnAnimEvent/1001_OnWateringCanUsed.asset

@@ -1,6 +1,6 @@
 {
     "registrySoGuid": "9b222e25bca13ca4cb927cd7a7790b90",
-    "currentRevision": 6,
+    "currentRevision": 7,
     "assets": [
         {
             "guid": "22a9c463731ede346a8ef8737b91a43e",
@@ -47,6 +47,17 @@
                     "rev": 6,
                     "id": 100,
                     "date": "2026-12-17T14:59:41Z"
+                }
+            ]
+        },
+        {
+            "guid": "4f7bf3044d63f294db87b3c41ec70166",
+            "lastKnownName": "OnWateringCanUsed.asset",
+            "history": [
+                {
+                    "rev": 7,
+                    "id": 1001,
+                    "date": "2026-12-18T17:27:03Z"
                 }
             ]
         },

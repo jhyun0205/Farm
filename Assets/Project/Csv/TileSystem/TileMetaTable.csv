@@ -1,3 +1,4 @@
 {id/int/UNIQUE},{name/string},{layerIndex/enum},{categoryMask/int},{connectGroupId/int},{ruleType/enum},{maxDurability/int}
 1,일반땅,Ground,1,0,None,1
-2,경작된 땅,Plowed,6,10,Blob8,1
+2,경작된 땅,Soil,6,10,Blob8,1
+3,젖은 땅,WetSoil,4,20,Blob8,1

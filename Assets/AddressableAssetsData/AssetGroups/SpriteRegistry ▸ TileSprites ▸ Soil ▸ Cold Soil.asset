@@ -1,0 +1,305 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: "SpriteRegistry \u25B8 TileSprites \u25B8 Soil \u25B8 Cold Soil"
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: "SpriteRegistry \u25B8 TileSprites \u25B8 Soil \u25B8 Cold Soil"
+  m_GUID: 835383e97d2340f43ba38afbbbe24141
+  m_SerializeEntries:
+  - m_GUID: 00e6c5cb9d856fa48a5cd3b15542b274
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100238_Region_02_38.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0b3ba4657a50e0b49a86c67cc11f428f
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100206_Region_02_06.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0d419eee70598834eb8cf2932b8c0c82
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100218_Region_02_18.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0fa417ecc99426b4ebe33efba64e810a
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100243_Region_02_43.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 10048d49a80705c4c81d9477b706ca48
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100225_Region_02_25.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 11bac460f25a04741bf7fafd371a37e8
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100216_Region_02_16.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 13cd544a2af65b045b10e35770dba897
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100235_Region_02_35.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 170d8f66d77d79a479634f5241f1e573
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100236_Region_02_36.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1a108572adbae1f4fbfdd8319d938e53
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100211_Region_02_11.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 277f6f0280a516641a12331a7882d0b2
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100210_Region_02_10.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 37359015b259a2948a90f1b5c421f48c
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100241_Region_02_41.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3932d5d55b24d004fad3dcf1acd25288
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100214_Region_02_14.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3b11214a868f7d044ab38b8325258ce1
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100203_Region_02_03.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3be710c95a0ba93469d172da1f0dff2d
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100230_Region_02_30.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4464cc0e918e73046a587a053890a762
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100212_Region_02_12.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4b0b8c4c3fdff1e40a07c2e67446d32d
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100237_Region_02_37.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4d24b1fbfd13bf242a8c9333a71d9871
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100239_Region_02_39.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 514402300c708884096bb9d39e22a623
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100221_Region_02_21.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 52b5885dbd3dcb9428bbeca72ce353d0
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100242_Region_02_42.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 53909e3272cb163408b9fe0bc934b536
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100224_Region_02_24.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 566d6248c75d88c40a88103b7723acec
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100244_Region_02_44.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 57d26579fa0c25646934f8350583b0db
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100231_Region_02_31.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5f53406f6e6e99643858d6e7af3513b6
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100208_Region_02_08.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6a443bf99e4a5da4e87f18ee91734fe2
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100240_Region_02_40.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 70ac4a8c41a000544893aae6ed92b47c
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100245_Region_02_45.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7a086c8175a8a144bb01a954f5f31484
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100207_Region_02_07.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7a9167d00ebcaf147965bd971dcd8a75
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100204_Region_02_04.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 81da1a92057b46640a382840a6e5d17e
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100219_Region_02_19.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 94df747855010f84eb9eada8613e8e7e
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100213_Region_02_13.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9de62d976259f374a9b8fb859fee9e7a
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100220_Region_02_20.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9f0332804423ca146a8c0cb7dbf05d58
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100222_Region_02_22.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a6495769f8bcb2a4088683e00cda9df5
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100229_Region_02_29.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: af8c5247c1c7bbf4f9a8b183e8715b8f
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100227_Region_02_27.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b181dfaa7333aa94b9e79258b3777a48
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100233_Region_02_33.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bfcac795be20fe345b9e26080b4ffabb
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100223_Region_02_23.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c736de23622ffbf43962ee927cf21f3e
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100246_Region_02_46.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d141cb5af39738e4ea6182760dca9ed6
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100205_Region_02_05.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d92bdc6453914cf468542f5bcb350416
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100217_Region_02_17.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d991eccd62aa8264d9f3e24ea286e2df
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100202_Region_02_02.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: df6e47346aeb3a140ba3ea28134f346f
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100228_Region_02_28.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e119962a95261bd4298636470e42cc6f
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100232_Region_02_32.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e333addcc9b96434d89a0755a173c0d4
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100234_Region_02_34.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ec7c0516778e1c949bbc3211cad61aca
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100209_Region_02_09.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ef654d5edc7768d45ba96ddcc9fbbdc7
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100201_Region_02_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f7a058e793d6dd84ebf6352118eee36a
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100200_Region_02_00.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fc0bfb0a27a77df4681c76de45aaf762
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100226_Region_02_26.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fd98bd31ed94dc64e8ef8c8261ccc002
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100200_Cold
+      Soil/100215_Region_02_15.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: b631d96092f96e44c8799570322cd6c6, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: fbc1474133efc8847804493892b10eff, type: 2}
+    - {fileID: 11400000, guid: 5b2e45c1031d802479c863327521de66, type: 2}

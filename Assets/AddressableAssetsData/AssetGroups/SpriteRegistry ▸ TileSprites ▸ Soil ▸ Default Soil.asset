@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: "SpriteRegistry \u25B8 TileSprites \u25B8 Soil \u25B8 Default Soil"
   m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
   m_GroupName: "SpriteRegistry \u25B8 TileSprites \u25B8 Soil \u25B8 Default Soil"
-  m_GUID: ebb3441908f920843b1567ba629cb0ca
+  m_GUID: 89458e4e6d6b1d241a98cdec795de479
   m_SerializeEntries:
   - m_GUID: 04df93b32f585ca4f81e7873061c663a
     m_Address: Assets/AssetRegistryTarget/SpriteRegistry/20000_TileSprites/100000_Soil/100000_Default

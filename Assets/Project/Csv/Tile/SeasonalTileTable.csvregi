@@ -13,28 +13,28 @@
       "registrySoGuid": "af2b4f0d87f8a9e49841f626ac0b28b6",
       "assetType": "UnityEngine.Sprite",
       "regiMetaPath": "../../AssetRegistryTarget/SpriteRegistry/.regimeta",
-      "syncedRevision": 5
+      "syncedRevision": 7
     },
     "summerSpriteId": {
       "registryName": "SpriteRegistry",
       "registrySoGuid": "af2b4f0d87f8a9e49841f626ac0b28b6",
       "assetType": "UnityEngine.Sprite",
       "regiMetaPath": "../../AssetRegistryTarget/SpriteRegistry/.regimeta",
-      "syncedRevision": 5
+      "syncedRevision": 7
     },
     "fallSpriteId": {
       "registryName": "SpriteRegistry",
       "registrySoGuid": "af2b4f0d87f8a9e49841f626ac0b28b6",
       "assetType": "UnityEngine.Sprite",
       "regiMetaPath": "../../AssetRegistryTarget/SpriteRegistry/.regimeta",
-      "syncedRevision": 5
+      "syncedRevision": 7
     },
     "winterSpriteId": {
       "registryName": "SpriteRegistry",
       "registrySoGuid": "af2b4f0d87f8a9e49841f626ac0b28b6",
       "assetType": "UnityEngine.Sprite",
       "regiMetaPath": "../../AssetRegistryTarget/SpriteRegistry/.regimeta",
-      "syncedRevision": 5
+      "syncedRevision": 7
     }
   }
 }
