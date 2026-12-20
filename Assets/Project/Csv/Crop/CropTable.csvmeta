@@ -13,10 +13,10 @@
       "daysToMaturity"
     ],
     [
-      "seedId"
+      "seedItemId"
     ],
     [
-      "seedName"
+      "seedItemName"
     ],
     [
       "defaultYieldCount"
@@ -35,11 +35,11 @@
     ],
     [
       "id",
-      "seedId"
+      "seedItemId"
     ],
     [
       "id",
-      "seedName"
+      "seedItemName"
     ],
     [
       "id",
@@ -55,11 +55,11 @@
     ],
     [
       "name",
-      "seedId"
+      "seedItemId"
     ],
     [
       "name",
-      "seedName"
+      "seedItemName"
     ],
     [
       "name",
@@ -71,11 +71,11 @@
     ],
     [
       "season",
-      "seedId"
+      "seedItemId"
     ],
     [
       "season",
-      "seedName"
+      "seedItemName"
     ],
     [
       "season",
@@ -83,26 +83,26 @@
     ],
     [
       "daysToMaturity",
-      "seedId"
+      "seedItemId"
     ],
     [
       "daysToMaturity",
-      "seedName"
+      "seedItemName"
     ],
     [
       "daysToMaturity",
       "defaultYieldCount"
     ],
     [
-      "seedId",
-      "seedName"
+      "seedItemId",
+      "seedItemName"
     ],
     [
-      "seedId",
+      "seedItemId",
       "defaultYieldCount"
     ],
     [
-      "seedName",
+      "seedItemName",
       "defaultYieldCount"
     ]
   ],
@@ -119,8 +119,8 @@
     },
     "seedItemFK": {
       "columns": [
-        "seedId",
-        "seedName"
+        "seedItemId",
+        "seedItemName"
       ],
       "targetTable": "ItemTable.csv"
     },
@@ -128,13 +128,6 @@
       "columns": [
         "CropItemId",
         "CropItemName"
-      ],
-      "targetTable": "ItemTable.csv"
-    },
-    "premiumCropItemFK": {
-      "columns": [
-        "premiumCropItemId",
-        "premiumCropItemName"
       ],
       "targetTable": "ItemTable.csv"
     }

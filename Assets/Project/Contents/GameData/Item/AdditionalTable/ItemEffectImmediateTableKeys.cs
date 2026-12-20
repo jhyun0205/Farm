@@ -10,5 +10,7 @@ namespace Farm.GameData.Item
         public const ulong _10_물뿌리개_100 = 5887648499813744305UL;
         /// <summary> Key: "20낫100" </summary>
         public const ulong _20_낫_100 = 6013551710978305808UL;
+        /// <summary> Key: "100볍씨101" </summary>
+        public const ulong _100_볍씨_101 = 9931940658381548760UL;
     }
 }

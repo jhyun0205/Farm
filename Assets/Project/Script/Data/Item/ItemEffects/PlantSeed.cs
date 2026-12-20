@@ -1,11 +1,12 @@
 using System;
 using UnityEngine;
 using Farm.Character;
+using CoreEngine.Helpers;
 
 namespace Farm.GameData.Item
 {
     [CreateAssetMenu(fileName = "PlantSeed", menuName = "Item/ItemEffect/PlantSeed")]
-    public class PlantSeed : BaseItemEffect
+    public class PlantSeed : ItemEffect
     {
         //[NonSerialized]
         //GlobalPoolManager _poolManager;
@@ -27,40 +28,41 @@ namespace Farm.GameData.Item
         //    }
         //}
 
-        public override void ApplyEffect(BaseCharacter character, ItemDataContainer item)
+        public override void Apply(BaseCharacter character, ItemRecord item, int[] effectValue = null)
         {
-            CharacterTileChecker tileChecker = null;
-            if (!character.TryGetFeature(out tileChecker)) return;
+            LogHelper.Log("씨 뿌리기 성공!");
+            //CharacterTileChecker tileChecker = null;
+            //if (!character.TryGetFeature(out tileChecker)) return;
 
-            CharacterCropDataSheet cropDataSheet = null;
-            if (!character.TryGetFeature(out cropDataSheet)) return;
+            //CharacterCropDataSheet cropDataSheet = null;
+            //if (!character.TryGetFeature(out cropDataSheet)) return;
 
-            CropViewer cropViewer = GetNewCrop(item);
+            //CropViewer cropViewer = GetNewCrop(item);
 
-            int cropId = GetCropIndexFromSeed(item);
-            CropContainer cropContainer = cropDataSheet.AcquireCrop(cropId);
-            cropContainer.SetCropPosition(tileChecker.GetTilePosition());
+            //int cropId = GetCropIndexFromSeed(item);
+            //CropContainer cropContainer = cropDataSheet.AcquireCrop(cropId);
+            //cropContainer.SetCropPosition(tileChecker.GetTilePosition());
 
-            // view에 Model 연결
-            cropViewer?.Connect(cropContainer);
+            //// view에 Model 연결
+            //cropViewer?.Connect(cropContainer);
         }
 
-        private int GetCropIndexFromSeed(ItemDataContainer item)
-        {
-            return item.GetIndex() % 1000;
-        }
+        //private int GetCropIndexFromSeed(ItemDataContainer item)
+        //{
+        //    return item.GetIndex() % 1000;
+        //}
 
-        private CropViewer GetNewCrop(ItemDataContainer item)
-        {
-            //GameObject newObject = PoolManager.Spawn(GlobalPoolType.Crop);
-            //if(newObject.TryGetComponent(out CropViewer asCropViewer))
-            //{
-            //    newObject.name = item.GetNameTag();
-            //    return asCropViewer;
-            //}
-            //Debug.LogWarning($"{newObject.name}에 CropViewer 컴포넌트 없음");
-            return null;
-        }
+        //private CropViewer GetNewCrop(ItemDataContainer item)
+        //{
+        //    //GameObject newObject = PoolManager.Spawn(GlobalPoolType.Crop);
+        //    //if(newObject.TryGetComponent(out CropViewer asCropViewer))
+        //    //{
+        //    //    newObject.name = item.GetNameTag();
+        //    //    return asCropViewer;
+        //    //}
+        //    //Debug.LogWarning($"{newObject.name}에 CropViewer 컴포넌트 없음");
+        //    return null;
+        //}
     }
 }
 

@@ -2,11 +2,11 @@
   "tableFileName": "CropTable.csv",
   "bindings": {
     "growthSpriteIds": {
-      "registryName": "CropIconRegistry",
-      "registrySoGuid": "de49d1be456059548bc3ea4f0a337c31",
+      "registryName": "SpriteRegistry",
+      "registrySoGuid": "af2b4f0d87f8a9e49841f626ac0b28b6",
       "assetType": "UnityEngine.Sprite",
-      "regiMetaPath": "../../CoreFramework/Project/SO Data/Registry/Sprites/CropIconRegistry/.regimeta",
-      "syncedRevision": 2
+      "regiMetaPath": "../../AssetRegistryTarget/SpriteRegistry/.regimeta",
+      "syncedRevision": 7
     }
   }
 }

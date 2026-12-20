@@ -1,6 +1,6 @@
 {
     "registrySoGuid": "9b222e25bca13ca4cb927cd7a7790b90",
-    "currentRevision": 7,
+    "currentRevision": 8,
     "assets": [
         {
             "guid": "22a9c463731ede346a8ef8737b91a43e",
@@ -58,6 +58,17 @@
                     "rev": 7,
                     "id": 1001,
                     "date": "2026-12-18T17:27:03Z"
+                }
+            ]
+        },
+        {
+            "guid": "5d2ae471f90ed044f897b8511d1561f6",
+            "lastKnownName": "PlantSeed.asset",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 101,
+                    "date": "2026-12-20T13:17:43Z"
                 }
             ]
         },

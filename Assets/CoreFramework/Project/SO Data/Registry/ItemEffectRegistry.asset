@@ -15,7 +15,9 @@ MonoBehaviour:
   _baseDirectory: Assets/AssetRegistryTarget/ItemEffectRegistry
   _entries:
   - Id: 100
-    PathDetail: 100_SimpleActionAnim/100_SimpleActionAnim.asset
+    PathDetail: 100_Immediate/100_SimpleActionAnim.asset
+  - Id: 101
+    PathDetail: 100_Immediate/101_PlantSeed.asset
   - Id: 1000
     PathDetail: 1000_OnAnimEvent/1000_OnHoeUsed.asset
   - Id: 1001

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: ItemEffectAnimFishedTable
   m_EditorClassIdentifier: Assembly-CSharp::Farm.GameData.Item.ItemEffectAnimFishedTable
   _preloadCommands:
-  - rid: 5935970132440907862
+  - rid: 5935970174164533334
   _table:
   - _hash: 58299259560170023
     _primarykey: "0\x1F1000"
@@ -38,7 +38,7 @@ MonoBehaviour:
   references:
     version: 2
     RefIds:
-    - rid: 5935970132440907862
+    - rid: 5935970174164533334
       type: {class: 'AssetPreloadCommand`2[[Farm.GameData.Item.ItemEffect, Assembly-CSharp],[Farm.GameData.Item.ItemEffectRegistry, Assembly-CSharp]]', ns: CoreEngine.GameData, asm: CoreEngine}
       data:
         ids: e803000000000000e903000000000000
