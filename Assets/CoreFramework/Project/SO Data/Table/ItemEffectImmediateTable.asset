@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: ItemEffectImmediateTable
   m_EditorClassIdentifier: Assembly-CSharp::Farm.GameData.Item.ItemEffectImmediateTable
   _preloadCommands:
-  - rid: 5935970174164533335
+  - rid: 5935970200138023013
   _table:
   - _hash: 17758860458641096388
     _primarykey: "0\x1F\uAD2D\uC774\x1F100"
@@ -58,7 +58,7 @@ MonoBehaviour:
   references:
     version: 2
     RefIds:
-    - rid: 5935970174164533335
+    - rid: 5935970200138023013
       type: {class: 'AssetPreloadCommand`2[[Farm.GameData.Item.ItemEffect, Assembly-CSharp],[Farm.GameData.Item.ItemEffectRegistry, Assembly-CSharp]]', ns: CoreEngine.GameData, asm: CoreEngine}
       data:
         ids: 64000000000000006500000000000000

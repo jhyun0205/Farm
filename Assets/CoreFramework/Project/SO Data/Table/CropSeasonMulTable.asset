@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0dfb294ba5479e41936617a7b79cf57, type: 3}
+  m_Name: CropSeasonMulTable
+  m_EditorClassIdentifier: Assembly-CSharp::Farm.GameData.Crop.CropSeasonMulTable
+  _preloadCommands: []
+  _table:
+  - _hash: 0
+    _primarykey: 0
+    season: 0
+    inSeasonMaxMul: 2
+    offSeasonMaxMul: 1.2
+  - _hash: 1
+    _primarykey: 1
+    season: 1
+    inSeasonMaxMul: 3
+    offSeasonMaxMul: 1.3
+  - _hash: 2
+    _primarykey: 2
+    season: 2
+    inSeasonMaxMul: 2
+    offSeasonMaxMul: 1.2
+  - _hash: 3
+    _primarykey: 3
+    season: 3
+    inSeasonMaxMul: 1.5
+    offSeasonMaxMul: 1.1
+  references:
+    version: 2
+    RefIds: []

@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: SeasonalTileTable
   m_EditorClassIdentifier: Assembly-CSharp::Farm.GameData.LevelDesign.SeasonalTileTable
   _preloadCommands:
-  - rid: 5935970174164533332
-  - rid: 5935970174164533333
+  - rid: 5935970200138023009
+  - rid: 5935970200138023010
   _table:
   - _hash: 6122822952379992265
     _primarykey: "20000\x1Ftest0"
@@ -84,11 +84,11 @@ MonoBehaviour:
   references:
     version: 2
     RefIds:
-    - rid: 5935970174164533332
+    - rid: 5935970200138023009
       type: {class: 'AssetPreloadCommand`2[[UnityEngine.Tilemaps.TileBase, UnityEngine.TilemapModule],[Farm.GameData.TileBaseRegistry, Assembly-CSharp]]', ns: CoreEngine.GameData, asm: CoreEngine}
       data:
         ids: 204e000000000000214e000000000000224e000000000000234e000000000000244e000000000000
-    - rid: 5935970174164533333
+    - rid: 5935970200138023010
       type: {class: 'AssetPreloadCommand`2[[UnityEngine.Sprite, UnityEngine.CoreModule],[Farm.GameData.SpriteRegistry, Assembly-CSharp]]', ns: CoreEngine.GameData, asm: CoreEngine}
       data:
         ids: 204e000000000000214e000000000000224e000000000000234e000000000000244e00000000000030750000000000003175000000000000327500000000000033750000000000003475000000000000409c000000000000419c000000000000429c000000000000439c000000000000449c00000000000050c300000000000051c300000000000052c300000000000053c300000000000054c3000000000000

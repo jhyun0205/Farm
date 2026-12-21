@@ -1,5 +1,6 @@
 using CoreEngine.GameData;
 using Farm.GameData.Item;
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -22,8 +23,8 @@ namespace Farm.GameData.Crop
         [TableColumn, SerializeField] private AssetId<Sprite, SpriteRegistry>[] growthSpriteIds;
 
         // 씨앗 아이템 참조
-        [TableColumn, SerializeField] private int seedId;
-        [TableColumn, SerializeField] private string seedName;
+        [TableColumn, SerializeField] private int seedItemId;
+        [TableColumn, SerializeField] private string seedItemName;
 
         // 수확물 아이템 참조
         [TableColumn, SerializeField] private int cropItemId;
@@ -31,7 +32,7 @@ namespace Farm.GameData.Crop
 
         /// <summary>
         /// <b>Coposite of</b><br/>
-        /// <see cref="seedId"/>, <see cref="seedName"/>
+        /// <see cref="seedItemId"/>, <see cref="seedItemName"/>
         /// </summary>
         [SerializeField] private ForeignKey<ItemRecord, ItemTable> seedItemFK;
 
@@ -40,6 +41,8 @@ namespace Farm.GameData.Crop
         /// <see cref="cropItemId"/>, <see cref="cropItemName"/>
         /// </summary>
         [SerializeField] private ForeignKey<ItemRecord, ItemTable> cropItemFK;
+
+        [SerializeField] private ForeignKey<CropSeasonMulRecord, CropSeasonMulTable> seasonMulFK;
 
         #endregion
 
@@ -51,6 +54,7 @@ namespace Farm.GameData.Crop
 
         public ForeignKey<ItemRecord, ItemTable> SeedItemFK => seedItemFK;
         public ForeignKey<ItemRecord, ItemTable> CropItemFK => cropItemFK;
+        public ForeignKey<CropSeasonMulRecord, CropSeasonMulTable> SeasonMulFK => seasonMulFK;
 
         public Sprite[] GetSprites()
         {

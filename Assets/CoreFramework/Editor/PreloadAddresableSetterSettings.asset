@@ -18,6 +18,9 @@ MonoBehaviour:
   - TypeFullName: Farm.GameData.CropIconRegistry
     TypeName: CropIconRegistry
     IsEnabled: 1
+  - TypeFullName: Farm.GameData.Crop.CropSeasonMulTable
+    TypeName: CropSeasonMulTable
+    IsEnabled: 1
   - TypeFullName: Farm.GameData.Crop.CropTable
     TypeName: CropTable
     IsEnabled: 1
