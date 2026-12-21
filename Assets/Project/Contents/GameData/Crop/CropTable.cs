@@ -66,6 +66,15 @@ namespace Farm.GameData.Crop
             }
             return result;
         }
+
+        public int GrowthStageCount => growthSpriteIds?.Length ?? 0;
+
+        public Sprite GetGrowthSprite(int stage)
+        {
+            if (growthSpriteIds == null || growthSpriteIds.Length == 0) return null;
+            int clamped = Mathf.Clamp(stage, 0, growthSpriteIds.Length - 1);
+            return growthSpriteIds[clamped].Get();
+        }
     }
     public class CropTable : BaseTable<CropRecord>
     {

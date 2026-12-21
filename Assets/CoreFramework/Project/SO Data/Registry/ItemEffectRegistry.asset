@@ -17,7 +17,7 @@ MonoBehaviour:
   - Id: 100
     PathDetail: 100_Immediate/100_SimpleActionAnim.asset
   - Id: 101
-    PathDetail: 100_Immediate/101_PlantSeed.asset
+    PathDetail: 100_Immediate/101_PlantSeedEffect.asset
   - Id: 1000
     PathDetail: 1000_OnAnimEvent/1000_OnHoeUsed.asset
   - Id: 1001

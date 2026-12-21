@@ -23,11 +23,13 @@ namespace Farm.Systems.TileContent
         private void OnEnable()
         {
             EventBus<TileChangedEvent>.Subscribe(OnTileChanged);
+            EventBus<TileLayerClearedEvent>.Subscribe(OnTileLayerCleared);
         }
 
         private void OnDisable()
         {
             EventBus<TileChangedEvent>.Unsubscribe(OnTileChanged);
+            EventBus<TileLayerClearedEvent>.Unsubscribe(OnTileLayerCleared);
         }
 
         private void OnDestroy()
@@ -74,6 +76,17 @@ namespace Farm.Systems.TileContent
             }
 
             targetTilemap.SetTile(position, tileAsset);
+        }
+
+        private void OnTileLayerCleared(TileLayerClearedEvent evt)
+        {
+            if (_layerTilemaps == null || evt.LayerIndex >= _layerTilemaps.Length) return;
+
+            Tilemap targetTilemap = _layerTilemaps[evt.LayerIndex];
+            if (targetTilemap != null)
+            {
+                targetTilemap.ClearAllTiles();
+            }
         }
     }
 }

@@ -1,6 +1,6 @@
 {
     "registrySoGuid": "9b222e25bca13ca4cb927cd7a7790b90",
-    "currentRevision": 8,
+    "currentRevision": 9,
     "assets": [
         {
             "guid": "22a9c463731ede346a8ef8737b91a43e",
@@ -69,6 +69,22 @@
                     "rev": 8,
                     "id": 101,
                     "date": "2026-12-20T13:17:43Z"
+                },
+                {
+                    "rev": 9,
+                    "id": 0,
+                    "date": "2026-12-21T20:18:08Z"
+                }
+            ]
+        },
+        {
+            "guid": "7fbb201de7adef14e852f95d4ccaa5f9",
+            "lastKnownName": "PlantSeedEffect.asset",
+            "history": [
+                {
+                    "rev": 9,
+                    "id": 101,
+                    "date": "2026-12-21T20:18:08Z"
                 }
             ]
         },

@@ -41,6 +41,15 @@ MonoBehaviour:
     connectGroupId: 20
     ruleType: 2
     maxDurability: 1
+  - _hash: 13274684965069125754
+    _primarykey: "4\x1F\uC791\uBB3C"
+    id: 4
+    name: "\uC791\uBB3C"
+    layerIndex: 3
+    categoryMask: 8
+    connectGroupId: 0
+    ruleType: 0
+    maxDurability: 1
   references:
     version: 2
     RefIds: []

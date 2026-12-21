@@ -37,7 +37,7 @@ namespace Farm.Systems.TileContent
         [SerializeField] private Vector2Int _gridSize = new Vector2Int(100, 100);
         [SerializeField] private Vector3 _worldOrigin = Vector3.zero;
         [SerializeField] private Vector2 _cellSize = Vector2.one;
-        [SerializeField] private byte _layerCount = 3; // 0: Ground, 1: Plowed, 2: Object
+        [SerializeField] private byte _layerCount = (byte)TileLayer.Count;
 
         [Header("Scene References")]
         [SerializeField] private TileGridRenderer _gridRenderer;

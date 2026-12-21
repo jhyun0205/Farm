@@ -20,8 +20,8 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 5d2ae471f90ed044f897b8511d1561f6
-    m_Address: Assets/AssetRegistryTarget/ItemEffectRegistry/100_Immediate/101_PlantSeed.asset
+  - m_GUID: 7fbb201de7adef14e852f95d4ccaa5f9
+    m_Address: Assets/AssetRegistryTarget/ItemEffectRegistry/100_Immediate/101_PlantSeedEffect.asset
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

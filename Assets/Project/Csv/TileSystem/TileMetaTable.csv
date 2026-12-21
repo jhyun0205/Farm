@@ -2,4 +2,4 @@
 1,일반땅,Ground,1,0,None,1
 2,경작된 땅,Soil,6,10,Blob8,1
 3,젖은 땅,WetSoil,4,20,Blob8,1
-4,작물,Crop,10,30,None,1
+4,작물,Object,8,0,None,1

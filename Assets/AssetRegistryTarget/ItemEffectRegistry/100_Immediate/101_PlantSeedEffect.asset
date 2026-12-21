@@ -9,6 +9,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: be5708c579b2e934b84a3cc6a4293371, type: 3}
-  m_Name: 101_PlantSeed
-  m_EditorClassIdentifier: Assembly-CSharp::Farm.GameData.Item.PlantSeed
+  m_Script: {fileID: 11500000, guid: bce8d724bdbaf004f8bcee5ea99d0c46, type: 3}
+  m_Name: 101_PlantSeedEffect
+  m_EditorClassIdentifier: Assembly-CSharp::Farm.GameData.PlantSeedEffect
+  _baseLayer: 1
+  _targetLayer: 3
+  _requiredBaseCategory: 4
+  _occupancyCheckMode: 0

@@ -12,5 +12,11 @@ namespace Farm.GameData.Item
         public const ulong _20_낫_100 = 6013551710978305808UL;
         /// <summary> Key: "100볍씨101" </summary>
         public const ulong _100_볍씨_101 = 9931940658381548760UL;
+        /// <summary> Key: "110토마토 씨앗101" </summary>
+        public const ulong _110_토마토_씨앗_101 = 4660099218244645196UL;
+        /// <summary> Key: "120호박 씨앗101" </summary>
+        public const ulong _120_호박_씨앗_101 = 17948928579885575241UL;
+        /// <summary> Key: "130딸기 씨앗101" </summary>
+        public const ulong _130_딸기_씨앗_101 = 326513250128494445UL;
     }
 }

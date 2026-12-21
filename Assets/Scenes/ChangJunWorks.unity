@@ -16897,7 +16897,7 @@ MonoBehaviour:
   _gridSize: {x: 100, y: 100}
   _worldOrigin: {x: 0, y: 0, z: 0}
   _cellSize: {x: 1, y: 1}
-  _layerCount: 3
+  _layerCount: 4
   _gridRenderer: {fileID: 1128181211}
   _initialTilemaps:
   - Tilemap: {fileID: 1790039558}

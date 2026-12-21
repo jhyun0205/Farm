@@ -11,6 +11,7 @@ namespace Farm.GameData.Tile
         Soil = 1, // 경작지 (마른 밭)
         WetSoil = 2, // 젖은 경작지
         Object = 3, // 상단 점유물 (작물, 바위, 나무 등)
+        Count, // 레이어 개수 (사용자 정의 레이어 추가 시 자동 증가)
     }
 
     /// <summary>

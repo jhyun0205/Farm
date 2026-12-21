@@ -1,3 +1,4 @@
+using System;
 using CoreEngine.EventBus;
 using CoreEngine.TileSystem.Contracts;
 using CoreEngine.TileSystem.Math;
@@ -96,6 +97,23 @@ namespace CoreEngine.TileSystem.Grid
             return true;
         }
 
+        public void ClearLayer(byte layerIndex)
+        {
+            if (layerIndex >= _layerCount)
+            {
+                return;
+            }
+
+            InternalTileCell[] layerArray = _layerCells[layerIndex];
+            if (layerArray == null)
+            {
+                return;
+            }
+
+            Array.Clear(layerArray, 0, layerArray.Length);
+            PublishTileLayerCleared(new TileLayerClearedEvent(layerIndex));
+        }
+
         private void Recalculate3x3AndPublish(Vector2Int centerPos, byte layerIndex, InternalTileCell[] layerArray)
         {
             int changedCount = 0;
@@ -150,9 +168,12 @@ namespace CoreEngine.TileSystem.Grid
 
         private void PublishTileChanged(in TileChangedEvent evt)
         {
-            // CoreEngine.EventBus 발행 호출부 (사용 중인 EventBus API 메서드명에 맞춰 연결)
             EventBus<TileChangedEvent>.Publish(evt);
-            // 구독은 EventBus<TileChangedEvent>.Subscribe(메서드);
+        }
+
+        private void PublishTileLayerCleared(in TileLayerClearedEvent evt)
+        {
+            EventBus<TileLayerClearedEvent>.Publish(evt);
         }
 
         private byte ComputeCellMaskIndex(
@@ -215,7 +236,6 @@ namespace CoreEngine.TileSystem.Grid
             if (info.LayerIndex >= _layerCount) return false;
 
             ref InternalTileCell cell = ref _layerCells[info.LayerIndex][flatIndex];
-            // InternalTileCell의 실제 할당 메서드/필드에 맞춰 값 세팅 (TileID, CategoryMask, MaxDurability 등)
             cell.Set(in info, maskIndex);
             return true;
         }

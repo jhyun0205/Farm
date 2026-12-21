@@ -1,71 +1,114 @@
 using CoreEngine.Facades;
 using CoreEngine.GameData;
 using CoreEngine.Helpers;
+using CoreEngine.TileSystem.Contracts;
 using Farm.Character;
+using Farm.Crop;
 using Farm.GameData.Crop;
 using Farm.GameData.Item;
-using Farm.Pool;
+using Farm.GameData.Tile;
 using UnityEngine;
-using UnityEngine.TextCore.Text;
 
 namespace Farm.GameData
 {
-    public class PlantSeedEffect : ItemEffect
+    [CreateAssetMenu(fileName = "PlantSeedEffect", menuName = MenuName + "PlantSeedEffect")]
+    public class PlantSeedEffect : BaseTilePlaceEffect
     {
-        private readonly TableHandler<CropTable, CropRecord> cropTableHandler = new();
-        private ObjectPoolManager objectPoolManager;
-        private ObjectPoolManager ObjectPoolManager => objectPoolManager 
-            ??= CoreFacade.GetManager<ObjectPoolManager>();
+        private readonly TableHandler<CropTable, CropRecord> _cropTableHandler = new();
 
-        public override void Apply(BaseCharacter character, ItemRecord item, int[] effectValue = null)
+        private CropManager _cropManager;
+        private CropRecord _pendingCropRecord;
+
+        private CropManager CropManager => _cropManager ??= CoreFacade.GetManager<CropManager>();
+
+        private void Reset()
         {
-            CharacterTileChecker tileChecker = null;
-            if (!character.TryGetFeature(out tileChecker)) return;
-
-            CharacterCropDataSheet cropDataSheet = null;
-            if (!character.TryGetFeature(out cropDataSheet)) return;
-
-            if (!TryGetCropRecord(item, out CropRecord cropRecord)) return;
-
-            CropViewer cropViewer = GetNewCrop(tileChecker);
-
-            //TODO: CropDataInstance 객체 만들기
-
-            // values를 사용해서 참조키 생성 필요함
-            //int cropId = GetCropIndexFromSeed(item);
-            //CropContainer cropContainer = cropDataSheet.AcquireCrop(cropId);
-            //cropContainer.SetCropPosition(tileChecker.GetTilePosition());
-
-            // view에 Model 연결
-            //cropViewer?.Connect(cropContainer);
+            _baseLayer = TileLayer.Soil;
+            _targetLayer = TileLayer.Object;
+            _requiredBaseCategory = TileCategory.Plantable;
+            _occupancyCheckMode = TileOccupancyCheckMode.TargetAndAbove;
         }
 
-        /// <summary>
-        /// <see cref="TableHandler{TTable, TRecord}.TryGetReferencingRecords(uint, ulong, out System.Collections.Generic.IReadOnlyList{TRecord})"/><br/>
-        /// 를 사용하여 seed아이템을 참조하는 <see cref="CropRecord"/>를 가져옴
-        /// </summary>
+        protected override ulong ResolveTargetTileId(BaseCharacter character, ItemRecord item, int[] effectValue)
+        {
+            // TODO: TileMetaTable에 Object 레이어용 범용 작물 점유 타일 추가 후 자동 생성 키로 교체
+            // return TileMetaTableKeys._4_작물;
+            return 0;
+        }
+
+        protected override bool CanApplyBeforePlace(BaseCharacter character, ItemRecord item, int[] effectValue)
+        {
+            _pendingCropRecord = null;
+
+            if (CropManager == null)
+            {
+                LogHelper.LogWarning($"[{name}] {nameof(CropManager)}를 찾을 수 없습니다.");
+                return false;
+            }
+
+            if (!TryGetCropRecord(item, out _pendingCropRecord))
+            {
+                return false;
+            }
+
+            return true;
+        }
+
+        protected override bool CanPlaceAtCell(
+            BaseCharacter character,
+            ItemRecord item,
+            ITileGridQuery query,
+            Vector2Int cell,
+            in TileSnapshot baseTile,
+            int[] effectValue)
+        {
+            if (CropManager.HasCrop(cell))
+            {
+                LogHelper.LogWarning($"[{name}] 이미 작물이 심어져 있는 셀입니다: {cell}");
+                return false;
+            }
+
+            return true;
+        }
+
+        protected override void OnTilePlaced(
+            BaseCharacter character,
+            ItemRecord item,
+            Vector2Int cell,
+            ulong tileId,
+            int[] effectValue)
+        {
+            if (_pendingCropRecord == null) return;
+
+            CropRecord record = _pendingCropRecord;
+            _pendingCropRecord = null;
+
+            if (!CropManager.RegisterPlantedCrop(cell, record))
+            {
+                // 드물게 등록이 실패한 경우 방금 올린 Object 점유 타일 롤백
+                if (character.TryGetFeature(out CharacterTileChecker tileChecker) && tileChecker.GridMutator != null)
+                {
+                    tileChecker.GridMutator.RemoveTileWithRules(cell, (byte)_targetLayer);
+                }
+            }
+        }
+
         private bool TryGetCropRecord(ItemRecord item, out CropRecord cropRecord)
         {
-            ulong seedId = (item as IIdentifiable).ID;
-            if (cropTableHandler.TryGetReferencingRecords(CropTable.INDEX_SEED, seedId,
-                out var result) && result is not null || result.Count != 0)
+            cropRecord = null;
+            if (item == null) return false;
+
+            ulong seedId = ((IIdentifiable)item).ID;
+            if (_cropTableHandler.TryGetReferencingRecords(CropTable.INDEX_SEED, seedId, out var result)
+                && result != null
+                && result.Count > 0)
             {
                 cropRecord = result[0];
                 return true;
             }
+
             LogHelper.LogError($"씨앗 -> 작물 역참조 실패: id = {seedId}");
-            cropRecord = null;
             return false;
-        }
-
-        private CropViewer GetNewCrop(CharacterTileChecker tileChecker)
-        {
-            var result = ObjectPoolManager.Spawn(ObjectPoolType.Crop,
-                tileChecker.GetTilePosition(),
-                Quaternion.identity);
-
-            if (result is CropViewer crop) return crop;
-            return null;
         }
     }
 }
