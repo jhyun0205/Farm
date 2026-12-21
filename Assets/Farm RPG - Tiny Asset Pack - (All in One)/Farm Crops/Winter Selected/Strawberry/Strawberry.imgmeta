@@ -1,0 +1,61 @@
+{
+  "image_path": "Strawberry.png",
+  "image_width": 128,
+  "image_height": 16,
+  "export_config": {
+    "output_dir": "output",
+    "separator": "_",
+    "padding_digits": 2,
+    "skip_transparent_tiles": true
+  },
+  "regions": [
+    {
+      "region_id": "a307cb3a",
+      "base_name": "Region_00",
+      "x": 0,
+      "y": 0,
+      "width": 128,
+      "height": 16,
+      "tile_width": 16,
+      "tile_height": 16,
+      "tile_order_path": "",
+      "custom_mappings": [
+        {
+          "id": 0,
+          "col": 0,
+          "row": 0
+        },
+        {
+          "id": 1,
+          "col": 1,
+          "row": 0
+        },
+        {
+          "id": 2,
+          "col": 2,
+          "row": 0
+        },
+        {
+          "id": 3,
+          "col": 3,
+          "row": 0
+        },
+        {
+          "id": 4,
+          "col": 4,
+          "row": 0
+        },
+        {
+          "id": 5,
+          "col": 5,
+          "row": 0
+        },
+        {
+          "id": 6,
+          "col": 7,
+          "row": 0
+        }
+      ]
+    }
+  ]
+}

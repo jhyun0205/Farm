@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: "SpriteRegistry \u25B8 CropGrowthSprites \u25B8 Summer \u25B8 Tomato"
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: "SpriteRegistry \u25B8 CropGrowthSprites \u25B8 Summer \u25B8 Tomato"
+  m_GUID: 60253e5f20c4197499f5cdc499fda947
+  m_SerializeEntries:
+  - m_GUID: 2d4e53b7c939d3049b3d207b2240144f
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/15000_CropGrowthSprites/16000_Summer/16000_Tomato/16003_Tomato_03.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6e77c01b3a473b746a9bf90cf90edc60
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/15000_CropGrowthSprites/16000_Summer/16000_Tomato/16004_Tomato_04.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7151b2f70b33cd74ea8a45faac0cf626
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/15000_CropGrowthSprites/16000_Summer/16000_Tomato/16006_Tomato_06.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 945d626a4c72faa4c95d87cd89ebe928
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/15000_CropGrowthSprites/16000_Summer/16000_Tomato/16005_Tomato_05.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a02a6eac2c1621b41b3a434af14d3298
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/15000_CropGrowthSprites/16000_Summer/16000_Tomato/16001_Tomato_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b1090f904ba9083409b37354710ae481
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/15000_CropGrowthSprites/16000_Summer/16000_Tomato/16007_Tomato_99.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c1dab0c02876a10488913ff0f3917428
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/15000_CropGrowthSprites/16000_Summer/16000_Tomato/16000_Tomato_00.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c853e5e46766a4f46bafb8a9d89ef8ee
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/15000_CropGrowthSprites/16000_Summer/16000_Tomato/16002_Tomato_02.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: b631d96092f96e44c8799570322cd6c6, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 682ebc66c839fc54c9e1214b55dba01b, type: 2}
+    - {fileID: 11400000, guid: c4d11b96cab8f6046b380109bd4cee3d, type: 2}

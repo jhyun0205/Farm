@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: "SpriteRegistry \u25B8 CropGrowthSprites \u25B8 Fall \u25B8 Pumpkin"
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: "SpriteRegistry \u25B8 CropGrowthSprites \u25B8 Fall \u25B8 Pumpkin"
+  m_GUID: f48c1e293f256e646a01ba6563f5857f
+  m_SerializeEntries:
+  - m_GUID: 189ad97749fdb9742ae8902218258d75
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/15000_CropGrowthSprites/17000_Fall/17000_Pumpkin/17001_Pumpkin_01.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2ae4f657d1908e14ca13e8abcd72ddfc
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/15000_CropGrowthSprites/17000_Fall/17000_Pumpkin/17003_Pumpkin_03.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2db03bb7ad9d13b44969d42e05da7b39
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/15000_CropGrowthSprites/17000_Fall/17000_Pumpkin/17004_Pumpkin_04.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 57bef87d22ff38a48bfee44b0509bcf2
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/15000_CropGrowthSprites/17000_Fall/17000_Pumpkin/17000_Pumpkin_00.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 807ddaaa07108d744b4fd8f22c8a8bb1
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/15000_CropGrowthSprites/17000_Fall/17000_Pumpkin/17002_Pumpkin_02.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9216472d32df9c841a97f96481e4606e
+    m_Address: Assets/AssetRegistryTarget/SpriteRegistry/15000_CropGrowthSprites/17000_Fall/17000_Pumpkin/17005_Pumpkin_99.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: b631d96092f96e44c8799570322cd6c6, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: c3c97469533119a468f812c152246537, type: 2}
+    - {fileID: 11400000, guid: ae6a52f4cd6f25b43831d045288c37ac, type: 2}

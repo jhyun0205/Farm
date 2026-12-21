@@ -16,6 +16,7 @@ namespace Farm.GameData.Crop
         // 재배 정보
         [TableColumn, SerializeField] private Season season; // 제철인 계절
         [TableColumn, SerializeField] private int daysToMaturity; // 수확까지 걸리는 날짜 (계산할때는 시간으로 환산)
+        [TableColumn, SerializeField] private int defaultYieldCount; // 기본 수확량
 
         // 성장 리소스
         [TableColumn, SerializeField] private AssetId<Sprite, SpriteRegistry>[] growthSpriteIds;
@@ -23,6 +24,10 @@ namespace Farm.GameData.Crop
         // 씨앗 아이템 참조
         [TableColumn, SerializeField] private int seedId;
         [TableColumn, SerializeField] private string seedName;
+
+        // 수확물 아이템 참조
+        [TableColumn, SerializeField] private int cropItemId;
+        [TableColumn, SerializeField] private string cropItemName;
 
         /// <summary>
         /// <b>Coposite of</b><br/>
@@ -32,7 +37,7 @@ namespace Farm.GameData.Crop
 
         /// <summary>
         /// <b>Coposite of</b><br/>
-        /// <see cref="id"/>, <see cref="name"/>
+        /// <see cref="cropItemId"/>, <see cref="cropItemName"/>
         /// </summary>
         [SerializeField] private ForeignKey<ItemRecord, ItemTable> cropItemFK;
 
@@ -42,6 +47,7 @@ namespace Farm.GameData.Crop
         public string CropName => name;
         public Season Season => season;
         public int DaysToMaturity => daysToMaturity;
+        public int DefaultYieldCount => defaultYieldCount;
 
         public ForeignKey<ItemRecord, ItemTable> SeedItemFK => seedItemFK;
         public ForeignKey<ItemRecord, ItemTable> CropItemFK => cropItemFK;

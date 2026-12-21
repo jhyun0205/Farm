@@ -1,0 +1,56 @@
+{
+  "image_path": "Pumpkin.png",
+  "image_width": 128,
+  "image_height": 16,
+  "export_config": {
+    "output_dir": "output",
+    "separator": "_",
+    "padding_digits": 2,
+    "skip_transparent_tiles": true
+  },
+  "regions": [
+    {
+      "region_id": "d7c9f925",
+      "base_name": "Pumpkin",
+      "x": 0,
+      "y": 0,
+      "width": 128,
+      "height": 16,
+      "tile_width": 16,
+      "tile_height": 16,
+      "tile_order_path": "",
+      "custom_mappings": [
+        {
+          "id": 0,
+          "col": 0,
+          "row": 0
+        },
+        {
+          "id": 1,
+          "col": 2,
+          "row": 0
+        },
+        {
+          "id": 2,
+          "col": 3,
+          "row": 0
+        },
+        {
+          "id": 3,
+          "col": 4,
+          "row": 0
+        },
+        {
+          "id": 4,
+          "col": 5,
+          "row": 0
+        },
+        {
+          "id": 5,
+          "col": 7,
+          "row": 0
+        }
+      ]
+    }
+  ]
+}

@@ -126,8 +126,8 @@
     },
     "cropItemFK": {
       "columns": [
-        "CropItemId",
-        "CropItemName"
+        "cropItemId",
+        "cropItemName"
       ],
       "targetTable": "ItemTable.csv"
     }

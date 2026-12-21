@@ -82,6 +82,62 @@ MonoBehaviour:
     PathDetail: 10000_ItemIcon/11000_Crop/11010_Tomato/11013_TomatoSeedPack.asset
   - Id: 11014
     PathDetail: 10000_ItemIcon/11000_Crop/11010_Tomato/11014_TomatoSeedPack!.asset
+  - Id: 15000
+    PathDetail: 15000_CropGrowthSprites/15000_Spring/15000_Rice/15000_Rice_00.png
+  - Id: 15001
+    PathDetail: 15000_CropGrowthSprites/15000_Spring/15000_Rice/15001_Rice_01.png
+  - Id: 15002
+    PathDetail: 15000_CropGrowthSprites/15000_Spring/15000_Rice/15002_Rice_02.png
+  - Id: 15003
+    PathDetail: 15000_CropGrowthSprites/15000_Spring/15000_Rice/15003_Rice_03.png
+  - Id: 15004
+    PathDetail: 15000_CropGrowthSprites/15000_Spring/15000_Rice/15004_Rice_04.png
+  - Id: 15005
+    PathDetail: 15000_CropGrowthSprites/15000_Spring/15000_Rice/15005_Rice_05.png
+  - Id: 15006
+    PathDetail: 15000_CropGrowthSprites/15000_Spring/15000_Rice/15006_Rice_99.png
+  - Id: 16000
+    PathDetail: 15000_CropGrowthSprites/16000_Summer/16000_Tomato/16000_Tomato_00.png
+  - Id: 16001
+    PathDetail: 15000_CropGrowthSprites/16000_Summer/16000_Tomato/16001_Tomato_01.png
+  - Id: 16002
+    PathDetail: 15000_CropGrowthSprites/16000_Summer/16000_Tomato/16002_Tomato_02.png
+  - Id: 16003
+    PathDetail: 15000_CropGrowthSprites/16000_Summer/16000_Tomato/16003_Tomato_03.png
+  - Id: 16004
+    PathDetail: 15000_CropGrowthSprites/16000_Summer/16000_Tomato/16004_Tomato_04.png
+  - Id: 16005
+    PathDetail: 15000_CropGrowthSprites/16000_Summer/16000_Tomato/16005_Tomato_05.png
+  - Id: 16006
+    PathDetail: 15000_CropGrowthSprites/16000_Summer/16000_Tomato/16006_Tomato_06.png
+  - Id: 16007
+    PathDetail: 15000_CropGrowthSprites/16000_Summer/16000_Tomato/16007_Tomato_99.png
+  - Id: 17000
+    PathDetail: 15000_CropGrowthSprites/17000_Fall/17000_Pumpkin/17000_Pumpkin_00.png
+  - Id: 17001
+    PathDetail: 15000_CropGrowthSprites/17000_Fall/17000_Pumpkin/17001_Pumpkin_01.png
+  - Id: 17002
+    PathDetail: 15000_CropGrowthSprites/17000_Fall/17000_Pumpkin/17002_Pumpkin_02.png
+  - Id: 17003
+    PathDetail: 15000_CropGrowthSprites/17000_Fall/17000_Pumpkin/17003_Pumpkin_03.png
+  - Id: 17004
+    PathDetail: 15000_CropGrowthSprites/17000_Fall/17000_Pumpkin/17004_Pumpkin_04.png
+  - Id: 17005
+    PathDetail: 15000_CropGrowthSprites/17000_Fall/17000_Pumpkin/17005_Pumpkin_99.png
+  - Id: 18000
+    PathDetail: 15000_CropGrowthSprites/18000_Winter/18000_Strawberry/18000_Strawberry_00.png
+  - Id: 18001
+    PathDetail: 15000_CropGrowthSprites/18000_Winter/18000_Strawberry/18001_Strawberry_01.png
+  - Id: 18002
+    PathDetail: 15000_CropGrowthSprites/18000_Winter/18000_Strawberry/18002_Strawberry_02.png
+  - Id: 18003
+    PathDetail: 15000_CropGrowthSprites/18000_Winter/18000_Strawberry/18003_Strawberry_03.png
+  - Id: 18004
+    PathDetail: 15000_CropGrowthSprites/18000_Winter/18000_Strawberry/18004_Strawberry_04.png
+  - Id: 18005
+    PathDetail: 15000_CropGrowthSprites/18000_Winter/18000_Strawberry/18005_Strawberry_05.png
+  - Id: 18006
+    PathDetail: 15000_CropGrowthSprites/18000_Winter/18000_Strawberry/18006_Strawberry_99.png
   - Id: 20000
     PathDetail: 20000_TileSprites/20000_Grass/20000_1GrassSpring/20000_GroundGrassSpring/20000_GroundGrassSpring00.asset
   - Id: 20001

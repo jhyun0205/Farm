@@ -1,6 +1,6 @@
 {
     "registrySoGuid": "af2b4f0d87f8a9e49841f626ac0b28b6",
-    "currentRevision": 7,
+    "currentRevision": 8,
     "assets": [
         {
             "guid": "0050dde7ac7524d4eaeb1cc0c7882a5d",
@@ -10,6 +10,17 @@
                     "rev": 2,
                     "id": 11002,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "00ca7130bbf887c489a4c2d0fb096d39",
+            "lastKnownName": "Rice_04.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 15004,
+                    "date": "2026-12-21T00:32:53Z"
                 }
             ]
         },
@@ -681,6 +692,17 @@
             ]
         },
         {
+            "guid": "189ad97749fdb9742ae8902218258d75",
+            "lastKnownName": "Pumpkin_01.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 17001,
+                    "date": "2026-12-21T00:32:53Z"
+                }
+            ]
+        },
+        {
             "guid": "1930023b63c2ae947b03f925b9517b01",
             "lastKnownName": "Region_01_23.png",
             "history": [
@@ -1223,6 +1245,17 @@
             ]
         },
         {
+            "guid": "2ae4f657d1908e14ca13e8abcd72ddfc",
+            "lastKnownName": "Pumpkin_03.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 17003,
+                    "date": "2026-12-21T00:32:53Z"
+                }
+            ]
+        },
+        {
             "guid": "2b0b4752149c8ef4e87378cbaed0b619",
             "lastKnownName": "Region_01_03.png",
             "history": [
@@ -1272,6 +1305,17 @@
             ]
         },
         {
+            "guid": "2d4e53b7c939d3049b3d207b2240144f",
+            "lastKnownName": "Tomato_03.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 16003,
+                    "date": "2026-12-21T00:32:53Z"
+                }
+            ]
+        },
+        {
             "guid": "2da8175cebd4ae24e8c96c659639e323",
             "lastKnownName": "Region_01_13.png",
             "history": [
@@ -1279,6 +1323,17 @@
                     "rev": 7,
                     "id": 100113,
                     "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
+            "guid": "2db03bb7ad9d13b44969d42e05da7b39",
+            "lastKnownName": "Pumpkin_04.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 17004,
+                    "date": "2026-12-21T00:32:53Z"
                 }
             ]
         },
@@ -1486,6 +1541,17 @@
             ]
         },
         {
+            "guid": "325294594fa5e094bb4701eebb347b33",
+            "lastKnownName": "Rice_05.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 15005,
+                    "date": "2026-12-21T00:32:53Z"
+                }
+            ]
+        },
+        {
             "guid": "32765737267fc3442833ec2f8b415c1f",
             "lastKnownName": "Crops_311.asset",
             "history": [
@@ -1530,6 +1596,17 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "35927d1081229d24c9063f847043eb56",
+            "lastKnownName": "Strawberry_99.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 18006,
+                    "date": "2026-12-21T00:32:53Z"
                 }
             ]
         },
@@ -1837,6 +1914,17 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "3f621de62467fef47a3f43c0f26afd96",
+            "lastKnownName": "Rice_02.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 15002,
+                    "date": "2026-12-21T00:32:53Z"
                 }
             ]
         },
@@ -2339,6 +2427,17 @@
             ]
         },
         {
+            "guid": "514c8da569942094a8a6dfff0fcb9a21",
+            "lastKnownName": "Strawberry_00.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 18000,
+                    "date": "2026-12-21T00:32:53Z"
+                }
+            ]
+        },
+        {
             "guid": "51da851ba1acb64478e81e9db39094d3",
             "lastKnownName": "Crops_297.asset",
             "history": [
@@ -2501,6 +2600,17 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "57bef87d22ff38a48bfee44b0509bcf2",
+            "lastKnownName": "Pumpkin_00.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 17000,
+                    "date": "2026-12-21T00:32:53Z"
                 }
             ]
         },
@@ -3037,6 +3147,17 @@
             ]
         },
         {
+            "guid": "68e0c88488031a84cbda132ed1bee429",
+            "lastKnownName": "Strawberry_02.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 18002,
+                    "date": "2026-12-21T00:32:53Z"
+                }
+            ]
+        },
+        {
             "guid": "694699c23c3577248ada03e3ae06e94b",
             "lastKnownName": "Crops_139.asset",
             "history": [
@@ -3235,6 +3356,17 @@
             ]
         },
         {
+            "guid": "6e77c01b3a473b746a9bf90cf90edc60",
+            "lastKnownName": "Tomato_04.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 16004,
+                    "date": "2026-12-21T00:32:53Z"
+                }
+            ]
+        },
+        {
             "guid": "6e7833a531d7e9f4195742defbe67ab2",
             "lastKnownName": "TomatoSeedPack!.asset",
             "history": [
@@ -3301,6 +3433,17 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "7151b2f70b33cd74ea8a45faac0cf626",
+            "lastKnownName": "Tomato_06.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 16006,
+                    "date": "2026-12-21T00:32:53Z"
                 }
             ]
         },
@@ -3674,6 +3817,17 @@
             ]
         },
         {
+            "guid": "807ddaaa07108d744b4fd8f22c8a8bb1",
+            "lastKnownName": "Pumpkin_02.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 17002,
+                    "date": "2026-12-21T00:32:53Z"
+                }
+            ]
+        },
+        {
             "guid": "80e0dfc253371084897ade1ec6e5a732",
             "lastKnownName": "Crops_12.asset",
             "history": [
@@ -3916,6 +4070,17 @@
             ]
         },
         {
+            "guid": "89f5a1cc3ecaf97488407016eb2ce594",
+            "lastKnownName": "Strawberry_05.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 18005,
+                    "date": "2026-12-21T00:32:53Z"
+                }
+            ]
+        },
+        {
             "guid": "8ac7844750b48b84ba848e68817c0447",
             "lastKnownName": "Crops_16.asset",
             "history": [
@@ -4115,6 +4280,17 @@
             ]
         },
         {
+            "guid": "9216472d32df9c841a97f96481e4606e",
+            "lastKnownName": "Pumpkin_99.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 17005,
+                    "date": "2026-12-21T00:32:53Z"
+                }
+            ]
+        },
+        {
             "guid": "9267d9a4cdca13c40a2984f42dbcd7a8",
             "lastKnownName": "WateringCan.asset",
             "history": [
@@ -4154,6 +4330,17 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "945d626a4c72faa4c95d87cd89ebe928",
+            "lastKnownName": "Tomato_05.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 16005,
+                    "date": "2026-12-21T00:32:53Z"
                 }
             ]
         },
@@ -4513,6 +4700,17 @@
                     "rev": 7,
                     "id": 100222,
                     "date": "2026-12-18T17:33:08Z"
+                }
+            ]
+        },
+        {
+            "guid": "a02a6eac2c1621b41b3a434af14d3298",
+            "lastKnownName": "Tomato_01.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 16001,
+                    "date": "2026-12-21T00:32:53Z"
                 }
             ]
         },
@@ -5124,6 +5322,17 @@
             ]
         },
         {
+            "guid": "b1090f904ba9083409b37354710ae481",
+            "lastKnownName": "Tomato_99.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 16007,
+                    "date": "2026-12-21T00:32:53Z"
+                }
+            ]
+        },
+        {
             "guid": "b13158d5032309c47bd887a4ad293583",
             "lastKnownName": "Crops_6.asset",
             "history": [
@@ -5205,6 +5414,17 @@
             ]
         },
         {
+            "guid": "b33ca72b409cb434e9b96d1e311a58f9",
+            "lastKnownName": "Strawberry_04.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 18004,
+                    "date": "2026-12-21T00:32:53Z"
+                }
+            ]
+        },
+        {
             "guid": "b38d85d93f373844287d8b09e107425f",
             "lastKnownName": "Region_01_07.png",
             "history": [
@@ -5239,6 +5459,17 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "b527a66404736724b9ccd8cb1647025b",
+            "lastKnownName": "Rice_01.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 15001,
+                    "date": "2026-12-21T00:32:53Z"
                 }
             ]
         },
@@ -5303,6 +5534,17 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "b85639f1cb061de4b9f22b5e24187c01",
+            "lastKnownName": "Strawberry_03.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 18003,
+                    "date": "2026-12-21T00:32:53Z"
                 }
             ]
         },
@@ -5447,6 +5689,17 @@
             ]
         },
         {
+            "guid": "bccf8bd56d84d884cbb9c6dfbf2504a4",
+            "lastKnownName": "Rice_03.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 15003,
+                    "date": "2026-12-21T00:32:53Z"
+                }
+            ]
+        },
+        {
             "guid": "bd082562767de454e9ec1fac8f37edac",
             "lastKnownName": "Shovel.asset",
             "history": [
@@ -5524,6 +5777,17 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "c1dab0c02876a10488913ff0f3917428",
+            "lastKnownName": "Tomato_00.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 16000,
+                    "date": "2026-12-21T00:32:53Z"
                 }
             ]
         },
@@ -5615,6 +5879,17 @@
                     "rev": 2,
                     "id": 11001,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "c3db0b80ca2b74b45b6b9555fcc21bcb",
+            "lastKnownName": "Rice_00.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 15000,
+                    "date": "2026-12-21T00:32:53Z"
                 }
             ]
         },
@@ -5758,6 +6033,17 @@
             ]
         },
         {
+            "guid": "c853e5e46766a4f46bafb8a9d89ef8ee",
+            "lastKnownName": "Tomato_02.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 16002,
+                    "date": "2026-12-21T00:32:53Z"
+                }
+            ]
+        },
+        {
             "guid": "c8574d09272e99b48b8fe8fbe8fe072b",
             "lastKnownName": "Region_00_02.png",
             "history": [
@@ -5765,6 +6051,17 @@
                     "rev": 5,
                     "id": 100002,
                     "date": "2026-12-17T16:27:20Z"
+                }
+            ]
+        },
+        {
+            "guid": "c86290aedd143814dbd3b0686bff9ff7",
+            "lastKnownName": "Rice_99.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 15006,
+                    "date": "2026-12-21T00:32:53Z"
                 }
             ]
         },
@@ -6329,6 +6626,17 @@
                     "rev": 2,
                     "id": 0,
                     "date": "2026-11-03T15:00:12Z"
+                }
+            ]
+        },
+        {
+            "guid": "deab68eb2e61bb043a2347914c48d030",
+            "lastKnownName": "Strawberry_01.png",
+            "history": [
+                {
+                    "rev": 8,
+                    "id": 18001,
+                    "date": "2026-12-21T00:32:53Z"
                 }
             ]
         },

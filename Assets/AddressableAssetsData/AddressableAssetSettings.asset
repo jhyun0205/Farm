@@ -67,6 +67,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: c37de41cf8803a645adf4c5ce20a75ca, type: 2}
   - {fileID: 11400000, guid: 8bf9faf451e5fb2409b859e8537cb87b, type: 2}
   - {fileID: 11400000, guid: 78df30c7e3ab2374d862ffcc0c17704f, type: 2}
+  - {fileID: 11400000, guid: 06f34bb251058cf4bb149f9e084c2caf, type: 2}
   - {fileID: 11400000, guid: f2a0b2173ef2993419a36d89d42fc216, type: 2}
   - {fileID: 11400000, guid: 49dbdea5799ed08448ff2656f5073803, type: 2}
   - {fileID: 11400000, guid: 4091b616c60c9094296b19074ee43a6c, type: 2}
@@ -79,10 +80,12 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 76a45e6642cea1a4a9c7bc923a3ae9fe, type: 2}
   - {fileID: 11400000, guid: 1c26690887be82a4f9bf45fa6d8dbca3, type: 2}
   - {fileID: 11400000, guid: 3d287bffda2fd684483b9f928cc2f9b9, type: 2}
+  - {fileID: 11400000, guid: 6b2e61dec8bc93845b80be2ab82e7877, type: 2}
   - {fileID: 11400000, guid: c7001cb48e8b9dd4c86a822d7bb89396, type: 2}
   - {fileID: 11400000, guid: fc7960fd5d47d604dbcb2d8b686eca27, type: 2}
   - {fileID: 11400000, guid: d8a61a9134eb1a04ba2e662b233675c0, type: 2}
   - {fileID: 11400000, guid: 32030d83b71b8694db56be96326da26d, type: 2}
+  - {fileID: 11400000, guid: 07983c55c92872540a78883ab75fd6bb, type: 2}
   - {fileID: 11400000, guid: 86003432e37c60742a9861df16410457, type: 2}
   - {fileID: 11400000, guid: 751b7f2d7ef92cc4aa1323a15122c24b, type: 2}
   - {fileID: 11400000, guid: ed0d0d8da2a82d742ac1c92a27d9bbae, type: 2}
@@ -99,6 +102,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: a31b36483d4473f4bb9a084760686315, type: 2}
   - {fileID: 11400000, guid: 58a29215b2d9ff9478449056604ffce7, type: 2}
   - {fileID: 11400000, guid: b549c7fcd83ae664f91ef9f52f585502, type: 2}
+  - {fileID: 11400000, guid: 49a04d658dc1e1a468385df3ab44b227, type: 2}
   - {fileID: 11400000, guid: c1673ad18591dfc44a52d7bffcee2168, type: 2}
   m_BuildSettings:
     m_LogResourceManagerExceptions: 1

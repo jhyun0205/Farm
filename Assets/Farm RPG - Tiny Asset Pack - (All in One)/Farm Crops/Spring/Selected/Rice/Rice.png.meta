@@ -146,10 +146,10 @@ TextureImporter:
       name: Rice_0
       rect:
         serializedVersion: 2
-        x: 4
-        y: 2
-        width: 6
-        height: 8
+        x: 0
+        y: 0
+        width: 16
+        height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -168,10 +168,10 @@ TextureImporter:
       name: Rice_2
       rect:
         serializedVersion: 2
-        x: 34
+        x: 32
         y: 0
-        width: 11
-        height: 9
+        width: 16
+        height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -190,10 +190,10 @@ TextureImporter:
       name: Rice_3
       rect:
         serializedVersion: 2
-        x: 49
+        x: 48
         y: 0
-        width: 12
-        height: 14
+        width: 16
+        height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -212,9 +212,9 @@ TextureImporter:
       name: Rice_4
       rect:
         serializedVersion: 2
-        x: 66
+        x: 64
         y: 0
-        width: 12
+        width: 16
         height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -234,9 +234,9 @@ TextureImporter:
       name: Rice_5
       rect:
         serializedVersion: 2
-        x: 81
+        x: 80
         y: 0
-        width: 14
+        width: 16
         height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -256,10 +256,10 @@ TextureImporter:
       name: Rice_1
       rect:
         serializedVersion: 2
-        x: 19
+        x: 16
         y: 0
-        width: 9
-        height: 7
+        width: 16
+        height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -278,12 +278,12 @@ TextureImporter:
       name: Rice_6
       rect:
         serializedVersion: 2
-        x: 113
-        y: 1
-        width: 14
-        height: 13
+        x: 112
+        y: 0
+        width: 16
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -308,18 +308,17 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":16.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Rice_0: -3491839630117010820
       Rice_1: -7717748059559288981
-      Rice_10: 4238236409227987491
       Rice_2: 3849808467749604940
       Rice_3: 2080791224664143242
       Rice_4: 5733057829911488661
       Rice_5: -7677782447180633166
       Rice_6: 5633819272060504536
-      Rice_7: 5053862805753939874
-      Rice_8: 1402554080066316049
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
