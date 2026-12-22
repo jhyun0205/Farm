@@ -67,7 +67,7 @@ namespace Farm.GameData.Crop
             return result;
         }
 
-        public int GrowthStageCount => growthSpriteIds?.Length ?? 0;
+        public int GrowthStageCount => growthSpriteIds?.Length -1 ?? 0;
 
         public Sprite GetGrowthSprite(int stage)
         {

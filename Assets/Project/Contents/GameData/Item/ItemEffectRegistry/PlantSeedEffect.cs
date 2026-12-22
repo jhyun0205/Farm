@@ -19,7 +19,17 @@ namespace Farm.GameData
         private CropManager _cropManager;
         private CropRecord _pendingCropRecord;
 
-        private CropManager CropManager => _cropManager ??= CoreFacade.GetManager<CropManager>();
+        private CropManager CropManager
+        {
+            get
+            {
+                if (_cropManager == null)
+                {
+                    _cropManager = CoreFacade.GetManager<CropManager>();
+                }
+                return _cropManager;
+            }
+        }
 
         private void Reset()
         {

@@ -24,7 +24,7 @@ namespace Farm.GameLogic.Time
         private const float REAL_SECONDS_PER_GAME_MINUTE = 1f;
 
         [Tooltip("현실의 60초 = 게임 속 1시간")]
-        private const float REAL_SECONDS_PER_GAME_HOUR = 3f; // [시계 테스트용] 원래 60f
+        private const float REAL_SECONDS_PER_GAME_HOUR = 60f;
 
         public static float DayLength { get; private set; } = 24f * 60f;
         public double TotalGameSeconds { get; private set; }
@@ -41,6 +41,16 @@ namespace Farm.GameLogic.Time
             // BaseManager(BaseLeaf)의 OnEnable에서 RegisterTick()이 자동 호출되므로 초기화만 수행
             _timerForMinute = 0f;
             _timerForHour = 0f;
+            TestTimeSet();
+        }
+
+        [System.Diagnostics.Conditional("UNITY_EDITOR")]
+        [System.Diagnostics.Conditional("DEVELOPMENT_BUILD")]
+        private void TestTimeSet()
+        {
+            float timeScale = 600f;
+            TimeDirector.Inst.SetWorldTimeScale(timeScale);
+            UnityEngine.Debug.LogWarning($"테스트를 위해 시간 배속: {timeScale}배");
         }
 
         /// <summary>
