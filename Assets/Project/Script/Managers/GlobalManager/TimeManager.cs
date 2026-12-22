@@ -41,17 +41,10 @@ namespace Farm.GameLogic.Time
             // BaseManager(BaseLeaf)의 OnEnable에서 RegisterTick()이 자동 호출되므로 초기화만 수행
             _timerForMinute = 0f;
             _timerForHour = 0f;
-            TestTimeSet();
         }
 
-        [System.Diagnostics.Conditional("UNITY_EDITOR")]
-        [System.Diagnostics.Conditional("DEVELOPMENT_BUILD")]
-        private void TestTimeSet()
-        {
-            float timeScale = 600f;
-            TimeDirector.Inst.SetWorldTimeScale(timeScale);
-            UnityEngine.Debug.LogWarning($"테스트를 위해 시간 배속: {timeScale}배");
-        }
+
+        
 
         /// <summary>
         /// DataManager(우선순위 0순위)가 세이브 파일을 읽은 후, 이 메서드를 호출하여 데이터를 주입(Inject)합니다.
@@ -111,5 +104,16 @@ namespace Farm.GameLogic.Time
         {
             DayLength = dayLength;
         }
+
+
+#if UNITY_EDITOR
+        [ContextMenuItem(nameof(TestTimeScale)+" 적용", nameof(TestTimeScaleApply))]
+        [SerializeField] private float TestTimeScale = 1;
+        private void TestTimeScaleApply()
+        {
+            TimeDirector.Inst.SetWorldTimeScale(TestTimeScale);
+            UnityEngine.Debug.LogWarning($"{nameof(TestTimeScaleApply)}실행!\n적용된 timeScale : {TestTimeScale}");
+        }
     }
+#endif
 }
