@@ -31,9 +31,7 @@ namespace Farm.GameData
 
         protected override ulong ResolveTargetTileId(BaseCharacter character, ItemRecord item, int[] effectValue)
         {
-            // TODO: TileMetaTable에 Object 레이어용 범용 작물 점유 타일 추가 후 자동 생성 키로 교체
-            // return TileMetaTableKeys._4_작물;
-            return 0;
+            return TileMetaTableKeys._4_작물;
         }
 
         protected override bool CanApplyBeforePlace(BaseCharacter character, ItemRecord item, int[] effectValue)
