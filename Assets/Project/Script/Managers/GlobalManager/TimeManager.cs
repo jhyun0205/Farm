@@ -4,6 +4,7 @@ using CoreEngine.TimeSystem;  // TimeDirector가 위치한 네임스페이스
 using System;
 using System.Collections;
 using UnityEngine;
+using CoreEngine.Helpers;
 
 namespace Farm.GameLogic.Time
 {
@@ -112,7 +113,8 @@ namespace Farm.GameLogic.Time
         private void TestTimeScaleApply()
         {
             TimeDirector.Inst.SetWorldTimeScale(TestTimeScale);
-            UnityEngine.Debug.LogWarning($"{nameof(TestTimeScaleApply)}실행!\n적용된 timeScale : {TestTimeScale}");
+            string message = $"{nameof(TestTimeScaleApply)}실행!\n적용된 timeScale : {TimeDirector.Inst.WorldTimeScale}";
+            LogHelper.Log(message, LogColor.Cyan);
         }
     }
 #endif
