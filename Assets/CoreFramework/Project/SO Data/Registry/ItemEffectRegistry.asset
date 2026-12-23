@@ -22,3 +22,5 @@ MonoBehaviour:
     PathDetail: 1000_OnAnimEvent/1000_OnHoeUsed.asset
   - Id: 1001
     PathDetail: 1000_OnAnimEvent/1001_OnWateringCanUsed.asset
+  - Id: 1002
+    PathDetail: 1000_OnAnimEvent/1002_OnSickleUsed.asset

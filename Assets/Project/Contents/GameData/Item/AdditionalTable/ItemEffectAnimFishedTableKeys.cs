@@ -8,5 +8,7 @@ namespace Farm.GameData.Item
         public const ulong _0_1000 = 58299259560170023UL;
         /// <summary> Key: "101001" </summary>
         public const ulong _10_1001 = 8769674432134636844UL;
+        /// <summary> Key: "201002" </summary>
+        public const ulong _20_1002 = 13961637920749054446UL;
     }
 }

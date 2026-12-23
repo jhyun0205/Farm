@@ -136,6 +136,27 @@ namespace Farm.Crop
             return new CropHarvestResult(true, wasRotten, record, yieldCount);
         }
 
+        public bool TryCutCrop(Vector2Int cellPos, out CropCutResult result)
+        {
+            if (!_crops.TryGetValue(cellPos, out CropInstance instance))
+            {
+                result = default;
+                return false;
+            }
+
+            CropGrowthState prevState = instance.State;
+            CropRecord record = instance.Record;
+            Vector3 dropWorldPos = ResolveWorldCenter(cellPos);
+
+            // 성숙 상태일 때만 수확량 산출, 덜 자람/썩음은 0 (단순 파괴)
+            // TODO: 추후 record.SeasonMulFK 기반 계절 배율 적용
+            int yieldCount = prevState == CropGrowthState.Mature ? record.DefaultYieldCount : 0;
+
+            RemoveCropInternal(cellPos, removeTileOccupancy: true);
+            result = new CropCutResult(true, prevState, record, yieldCount, dropWorldPos);
+            return true;
+        }
+
         public bool RemoveCrop(Vector2Int cellPos, bool removeTileOccupancy = true)
         {
             return RemoveCropInternal(cellPos, removeTileOccupancy);

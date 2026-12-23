@@ -4,7 +4,8 @@ namespace Farm.Pool
 {
     public enum ObjectPoolType
     {
-        Crop
+        Crop,
+        WorldDropItem
     }
     public class ObjectPoolManager : BaseObjectPoolManager<ObjectPoolType>
     {

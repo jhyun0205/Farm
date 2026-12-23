@@ -1,7 +1,18 @@
 {
     "registrySoGuid": "9b222e25bca13ca4cb927cd7a7790b90",
-    "currentRevision": 9,
+    "currentRevision": 10,
     "assets": [
+        {
+            "guid": "0beaa3e8972e17d4c82593c46ac0c215",
+            "lastKnownName": "OnSickleUsed.asset",
+            "history": [
+                {
+                    "rev": 10,
+                    "id": 1002,
+                    "date": "2026-12-23T00:55:56Z"
+                }
+            ]
+        },
         {
             "guid": "22a9c463731ede346a8ef8737b91a43e",
             "lastKnownName": "WateringAnimStart.asset",

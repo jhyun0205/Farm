@@ -15,6 +15,11 @@ MonoBehaviour:
   m_GroupName: "ItemEffectRegistry \u25B8 OnAnimEvent"
   m_GUID: 7bb471e8f181c3b4f8a12d864782c53a
   m_SerializeEntries:
+  - m_GUID: 0beaa3e8972e17d4c82593c46ac0c215
+    m_Address: Assets/AssetRegistryTarget/ItemEffectRegistry/1000_OnAnimEvent/1002_OnSickleUsed.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 29dd7a24f166c0e45936acfbc58a17bb
     m_Address: Assets/AssetRegistryTarget/ItemEffectRegistry/1000_OnAnimEvent/1000_OnHoeUsed.asset
     m_ReadOnly: 0

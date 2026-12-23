@@ -2,6 +2,6 @@
     "registryName": "ItemEffectRegistry",
     "registrySoGuid": "9b222e25bca13ca4cb927cd7a7790b90",
     "assetType": "Farm.GameData.Item.ItemEffect",
-    "currentRevision": 9,
-    "lastBakedUtc": "2026-12-21T20:18:08Z"
+    "currentRevision": 10,
+    "lastBakedUtc": "2026-12-23T00:55:56Z"
 }
