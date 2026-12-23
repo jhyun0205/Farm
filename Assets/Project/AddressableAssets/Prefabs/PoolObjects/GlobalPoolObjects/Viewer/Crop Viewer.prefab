@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: -6368098758158284201}
   - component: {fileID: 3590068051833199610}
   m_Layer: 9
-  m_Name: Crop
+  m_Name: Crop Viewer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
