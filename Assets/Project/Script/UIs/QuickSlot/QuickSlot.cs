@@ -32,6 +32,9 @@ namespace Farm.UI.Item
         // [추가] UI에서 현재 선택된 슬롯 번호를 기억하기 위한 변수
         private int currentIndex = -1;
 
+        // 현재 화면에 보여주고 있는 인벤토리
+        private CharacterInventory inventory;
+
         private readonly InterfaceBinderContainer _binder = new();
         private readonly InterfaceReceiver<QuickSlotControl> _controllerReceiver = new();
 
@@ -106,11 +109,13 @@ namespace Farm.UI.Item
             //inventory.Event_OnSelectedSlotChanged += OnSelectedSlotChanged;
             //inventory.Event_OnItemSlotChanged += OnItemSlotChanged;
 
+            inventory = characterData.Inventory;
+
             // view에 model을 연결
             for (int i = 0; i < itemViewers.Length; i++)
             {
                 ItemViewer viewer = itemViewers[i];
-                viewer.Connect(characterData.Inventory.Items[i]);
+                viewer.Connect(inventory.GetItem(i));
                 viewer.UpdateView();
             }
 
@@ -176,8 +181,10 @@ namespace Farm.UI.Item
 
         void IQuickSlotUpdate.OnItemSlotChanged(int index)
         {
-            //itemViewers[index].Connect()
-            itemViewers[index].UpdateView();
+            if (inventory == null || index < 0 || index >= itemViewers.Length) return;
+
+            // 슬롯의 아이템 객체 자체가 바뀌었을 수 있으므로 다시 연결 (Connect가 화면 갱신까지 처리)
+            itemViewers[index].Connect(inventory.GetItem(index));
         }
     }
 }

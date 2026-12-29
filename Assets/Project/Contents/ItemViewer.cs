@@ -26,7 +26,7 @@ namespace Farm.UI.Item
             if (iconImage)
             {
                 iconImage.color = Color.white;
-                // TODO: ItemRecord에 아이콘 AssetId가 추가되면 iconImage.sprite = record.Icon.Get(); 연결
+                iconImage.sprite = record.ItemSprite;
             }
         }
 

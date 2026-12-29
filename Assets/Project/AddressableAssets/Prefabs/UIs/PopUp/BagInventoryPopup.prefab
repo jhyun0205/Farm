@@ -86,6 +86,7 @@ GameObject:
   - component: {fileID: 7521044717189118003}
   - component: {fileID: 7208817836159339390}
   - component: {fileID: 3367865114227640766}
+  - component: {fileID: 4417263950182736451}
   m_Layer: 5
   m_Name: BagInventoryPopup
   m_TagString: Untagged
@@ -134,6 +135,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d7be598e869eb38409b29408c0bb7fa3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Farm.UI.BagInventoryPopup
+--- !u!114 &4417263950182736451
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8474732692741613034}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b189673acd2add643eecae1005f9075, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Farm.UI.Item.BagInventoryView
 --- !u!1001 &3581194712885215441
 PrefabInstance:
   m_ObjectHideFlags: 0

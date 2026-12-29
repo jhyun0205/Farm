@@ -14,14 +14,21 @@ namespace Farm.Character
     [Serializable]
     public class CharacterInventory : BaseDataHandler<ItemTable, ItemRecord, ItemInstance, ItemDataToSave>
     {
+        // 한 배열을 나눠 쓴다: 0 ~ 8 퀵슬롯, 9 ~ 44 가방
         public const int QUICK_SLOT_SIZE = 9;
+        public const int BAG_SLOT_SIZE = 36;
+        public const int TOTAL_SLOT_SIZE = QUICK_SLOT_SIZE + BAG_SLOT_SIZE;
 
         protected int curItemIndex;
-        protected ItemInstance[] items = new ItemInstance[QUICK_SLOT_SIZE];
+        protected bool hasBag;  // TODO: 저장 기능 구현 시 함께 저장 필요
+        protected ItemInstance[] items = new ItemInstance[TOTAL_SLOT_SIZE];
         public IReadOnlyList<ItemInstance> Items => items;
 
         private readonly InterfaceReceiver<IQuickSlotUpdate> _quickSlotUpdateReceiver = new();
         private CharacterActionController actionController;
+
+        // 가방을 얻기 전에는 열어볼 수 없는 칸에 아이템이 들어가지 않도록 퀵슬롯만 사용
+        public int UnlockedSlotCount => hasBag ? TOTAL_SLOT_SIZE : QUICK_SLOT_SIZE;
 
         public int CurItemIndex => curItemIndex;
         public ItemInstance CurrentItem => GetItem(curItemIndex);
@@ -31,6 +38,7 @@ namespace Farm.Character
             base.OnInitialized();
             Array.Clear(items, 0, items.Length);
             curItemIndex = 0;
+            hasBag = false;
             Host.TryGetFeature(out actionController);
         }
 
@@ -46,6 +54,9 @@ namespace Farm.Character
             AcquireItem(ItemTableKeys._20_낫);
             AcquireItem(ItemTableKeys._100_볍씨, 50);
             //AcquireItem(ItemTableKeys._30_낚시대, 1);
+            // 가방 창 확인용: 퀵슬롯을 넘친 볍씨가 가방 칸으로 들어감 (확인 후 두 줄 삭제)
+            AcquireItem(ItemTableKeys._1_가방);
+            AcquireItem(ItemTableKeys._100_볍씨, 1000);
 #endif
         }
 
@@ -55,40 +66,14 @@ namespace Farm.Character
             base.OnDespawn();
         }
 
-        public override void LoadData()
-        {
-            Array.Clear(items, 0, items.Length);
-
-            var loadedList = repository.Load(tableHandler, (record, saveData) => new ItemInstance(record, saveData));
-            foreach (var instance in loadedList)
-            {
-                int slotIdx = instance.RuntimeData.slotIndex;
-                if (0 <= slotIdx && slotIdx < items.Length && items[slotIdx] == null)
-                {
-                    items[slotIdx] = instance;
-                }
-                else
-                {
-                    LogHelper.LogWarning($"유효하지 않거나 중복된 슬롯 인덱스({slotIdx}) 로드됨.");
-                }
-            }
-
-            if (_quickSlotUpdateReceiver.TryGet(out var quickSlotUpdate))
-            {
-                for (int i = 0; i < items.Length; i++)
-                {
-                    quickSlotUpdate.OnItemSlotChanged(i);
-                }
-            }
-
-            NotifySelectedSlotChanged();
-        }
+        // 부모 클래스가 요구하는 함수라 자리만 남김. 불러오기는 세이브 데이터 형식이 정해지면 구현
+        public override void LoadData() { }
 
         public ItemInstance GetItem(int index)
         {
             return items.TryGet(index, out var slot) ? slot : null;
         }
-
+        // 마우스 휠로 교체하는걸 퀵슬롯만 가능하게 
         public void ScrollSlot(float scrollDelta)
         {
             if (scrollDelta == 0) return;
@@ -96,15 +81,16 @@ namespace Farm.Character
             if (scrollDelta > 0) curItemIndex--;
             else curItemIndex++;
 
-            if (curItemIndex < 0) curItemIndex = items.Length - 1;
-            else if (curItemIndex >= items.Length) curItemIndex = 0;
+            // 손에 들 수 있는 것은 퀵슬롯 아이템뿐이므로 가방 칸은 돌지 않음
+            if (curItemIndex < 0) curItemIndex = QUICK_SLOT_SIZE - 1;
+            else if (curItemIndex >= QUICK_SLOT_SIZE) curItemIndex = 0;
 
             NotifySelectedSlotChanged();
         }
 
         public void SetSelectedSlot(int index)
         {
-            if (0 <= index && index < items.Length)
+            if (0 <= index && index < QUICK_SLOT_SIZE)
             {
                 curItemIndex = index;
                 NotifySelectedSlotChanged();
@@ -124,67 +110,97 @@ namespace Farm.Character
             actionController?.EquipItem(curItemIndex);
             EventBus<SelectedSlotChangedEvent>.Publish(new SelectedSlotChangedEvent { SlotIndex = curItemIndex });
         }
+        // 칸에 변화가 생기면 호출
+        private void NotifyItemSlotChanged(int index)
+        {
+            // 퀵슬롯 UI에는 가방 칸이 없으므로 앞쪽 9칸만 전달
+            if (index < QUICK_SLOT_SIZE && _quickSlotUpdateReceiver.TryGet(out var quickSlotUpdate))
+            {
+                quickSlotUpdate.OnItemSlotChanged(index);
+            }
+
+            EventBus<ItemSlotChangedEvent>.Publish(new ItemSlotChangedEvent { Inventory = this, SlotIndex = index });
+        }
 
         /// <summary>
-        /// 필드에서 아이템 획득 시 호출 (ItemRecordKeys의 ulong 해시 전달)
+        /// 아이템 획득 (ItemTableKeys의 ulong 해시 전달)
         /// </summary>
         public void AcquireItem(ulong itemKey, int count = 1)
         {
             if (count <= 0) return;
             if (!tableHandler.TryGetRecord(itemKey, out ItemRecord record)) return;
 
-            int remainCount = count;
-            _quickSlotUpdateReceiver.TryGet(out var quickSlotUpdate);
+            AcquireItem(record, count, out int remainCount, out _);
 
-            // 1단계: 이미 같은 아이템이 들어있고 여유 공간이 있는 슬롯들에 먼저 채움
-            for (int i = 0; i < items.Length && remainCount > 0; i++)
+            if (remainCount > 0)
+            {
+                LogHelper.LogWarning($"인벤토리가 꽉 차서 {record.Name} {remainCount}개를 획득하지 못했습니다.");
+            }
+        }
+
+        
+        // 아이템 획득. 같은 아이템 스택 -> 퀵슬롯 빈칸 -> 가방 빈칸 순서로 채우고,
+        // 최대 스택을 넘는 수량은 다음 빈칸으로 넘긴다.
+        /// </summary>
+        /// <param name="remainCount">칸이 부족해 넣지 못한 수량</param>
+        /// <param name="firstSlotIndex">처음으로 들어간 슬롯 번호 (칸에 넣지 않았으면 -1)</param>
+        /// <returns>실제로 획득한 수량</returns>
+        public int AcquireItem(ItemRecord record, int count, out int remainCount, out int firstSlotIndex)
+        {
+            remainCount = Math.Max(0, count);
+            firstSlotIndex = -1;
+            if (record == null || count <= 0) return 0;
+
+            // 첫 가방은 칸을 차지하지 않고 가방 칸을 열어준다 (퀵슬롯이 꽉 차도 획득 가능)
+            if (!hasBag && record.HashedPK == ItemTableKeys._1_가방)
+            {
+                hasBag = true;
+                remainCount--;
+            }
+
+            int slotCount = UnlockedSlotCount;
+
+            // 같은 아이템이 있고 여유가 있는 칸에 먼저 합침 (장비 제외)
+            for (int i = 0; i < slotCount && remainCount > 0; i++)
             {
                 ItemInstance slot = items[i];
-                if (slot != null && slot.Record.HashedPK == itemKey && slot.CanAddMore())
+                if (slot != null && slot.Record.HashedPK == record.HashedPK && slot.CanAddMore())
                 {
                     slot.Push(remainCount, out remainCount);
-                    // 이미 존재하는 인스턴스의 수량만 변했으므로 ItemInstance 내부 이벤트로도 갱신되지만 명시적 호출 유지 가능
+                    if (firstSlotIndex < 0) firstSlotIndex = i;
                 }
             }
 
-            // 2단계: 남은 수량이 있다면 빈 슬롯(null)들을 순회하며 새 인스턴스 생성 (다중 슬롯 오버플로우 대응)
-            for (int i = 0; i < items.Length && remainCount > 0; i++)
+            // 남은 수량은 앞 번호의 빈칸부터 새로 넣음
+            for (int i = 0; i < slotCount && remainCount > 0; i++)
             {
-                if (items[i] == null)
+                if (items[i] != null) continue;
+
+                ItemInstance newInstance = new ItemInstance(record, i);
+                newInstance.Push(remainCount, out remainCount);
+
+                items[i] = newInstance;
+                repository.Add(newInstance);
+                if (firstSlotIndex < 0) firstSlotIndex = i;
+
+                NotifyItemSlotChanged(i);
+                if (i == curItemIndex)
                 {
-                    ItemInstance newInstance = new ItemInstance(record, i);
-                    newInstance.Push(remainCount, out remainCount);
-
-                    items[i] = newInstance;
-                    repository.Add(newInstance);
-
-                    // null이었던 슬롯에 새 객체가 할당되었으므로 UI에 재연결 요청
-                    quickSlotUpdate?.OnItemSlotChanged(i);
-
-                    if (i == curItemIndex)
-                    {
-                        NotifySelectedSlotChanged();
-                    }
+                    NotifySelectedSlotChanged();
                 }
             }
 
-            int acquiredCount = count - remainCount;   // 실제로 인벤토리에 들어간 개수 계산
-            if (acquiredCount > 0)                     // 1개라도 들어갔으면
+            int acquiredCount = count - remainCount;
+            if (acquiredCount > 0)
             {
                 EventBus<ItemAcquiredEvent>.Publish(new ItemAcquiredEvent   // 이벤트 발행 (구독자 없으면 그냥 무시됨)
                 {
-                    ItemKey = itemKey,
+                    ItemKey = record.HashedPK,
                     Count = acquiredCount
                 });
             }
 
-            if (remainCount > 0)
-            {
-                LogHelper.LogWarning($"인벤토리(퀵슬롯)가 꽉 차서 {record.Name} {remainCount}개를 획득하지 못했습니다.");
-                // TODO: 남은 수량(remainCount)만큼 필드에 드랍 아이템 생성
-            }
-
-
+            return acquiredCount;
         }
 
         public void UseItem(int count = 1)
@@ -214,11 +230,7 @@ namespace Farm.Character
                         repository.Remove(item);
                         items[curItemIndex] = null;
                         NotifySelectedSlotChanged();
-
-                        if (_quickSlotUpdateReceiver.TryGet(out var quickSlotUpdate))
-                        {
-                            quickSlotUpdate.OnItemSlotChanged(curItemIndex);
-                        }
+                        NotifyItemSlotChanged(curItemIndex);
                     }
                 }
 
@@ -233,6 +245,12 @@ namespace Farm.Character
 
         public struct SelectedSlotChangedEvent : IEvent
         {
+            public int SlotIndex;
+        }
+
+        public struct ItemSlotChangedEvent : IEvent   // 슬롯에 든 아이템이 새로 생기거나 사라졌을 때 (수량 변화는 ItemInstance 이벤트가 담당)
+        {
+            public CharacterInventory Inventory;
             public int SlotIndex;
         }
 

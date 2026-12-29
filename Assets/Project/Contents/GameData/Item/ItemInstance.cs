@@ -10,7 +10,7 @@ namespace Farm.GameData.Item
     {
         public int amount;      // 아이템 개수
         public int durability;  // 아이템 내구도 (장비 외에는 -1)
-        public int slotIndex;   // 퀵슬롯 위치 (0 ~ 8)
+        public int slotIndex;   // 슬롯 위치 (0 ~ 8 퀵슬롯, 9 ~ 44 가방)
     }
 
     public class ItemInstance : BaseDataInstance<ItemRecord, ItemDataToSave>
@@ -33,12 +33,6 @@ namespace Farm.GameData.Item
             RuntimeData.slotIndex = slotIndex;
             RuntimeData.amount = 0;
             RuntimeData.durability = IsEquipment ? MaxDurability : -1;
-        }
-
-        // 세이브 데이터 로드 시 생성자
-        public ItemInstance(ItemRecord record, ItemDataToSave runtimeData) : base(record, runtimeData)
-        {
-            InitializeRelationalData();
         }
 
         private void InitializeRelationalData()
@@ -143,36 +137,6 @@ namespace Farm.GameData.Item
             }
 
             RuntimeData.durability = Math.Max(0, RuntimeData.durability - count);
-            Event_OnRuntimeDataChanged?.Invoke();
-        }
-
-        public void RefillDurability()
-        {
-            if (!IsEquipment)
-            {
-                LogHelper.LogError("장비가 아닌 객체의 내구도 변화 시도!");
-                return;
-            }
-
-            RuntimeData.durability = MaxDurability;
-            Event_OnRuntimeDataChanged?.Invoke();
-        }
-
-        public void RefillDurability(int fillAmount, out int remain)
-        {
-            remain = 0;
-            if (!IsEquipment)
-            {
-                LogHelper.LogError("장비가 아닌 객체의 내구도 변화 시도!");
-                return;
-            }
-            if (fillAmount < 1)
-            {
-                LogHelper.LogError("fillAmount 개수가 음수이거나 0임");
-                return;
-            }
-
-            AddAndGetExcess(ref RuntimeData.durability, fillAmount, MaxDurability, out remain);
             Event_OnRuntimeDataChanged?.Invoke();
         }
 
